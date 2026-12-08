@@ -393,3 +393,9 @@ poppone/davidedurazzi-sito: sono le regole e la squadra.
 I cron di GitHub arrivano con ore di ritardo. Il 9/11 Motori è rimasto senza Short. Ogni giro del mattino, quindi:
 - lancia le due uscite del giorno con `gh api -X POST repos/poppone/samaritan-notizie/actions/workflows/samaritan.yml/dispatches -f ref=main -f "inputs[slot]=1"` e poi la stessa cosa con `slot=2`. Pubblicano alle 12:00 e alle 14:00 con publishAt, e il freno anti-doppioni ferma i cron quando arrivano;
 - controlla in `cronologia_trend.json` che il giorno prima ci siano 2 voci. Se ne manca una, scrivilo nel verbale con il motivo preso dal log della run (per esempio uno script scartato dal controllo anti-invenzioni).
+
+## Strategie virali da soli (regola fissa di Davide, 08/12/2026)
+Davide: "queste strategie devi cercarle tu o qualche agente, vale anche per i video che fa Samaritan". Non aspettare che le chieda lui:
+- ogni giro, insieme alla regola 6y, cerca nei dati (Metricool, performance.json di Samaritan e samaritan-notizie) cosa trattiene di più e applica subito UNA correzione, scrivendola nel verbale;
+- clip delle live: il momento più forte nei primi 2-3 secondi, poi "come ci sono arrivato?" e il racconto. Durata 25-35 s, niente intro. Su TikTok si esce alle 10, alle 12 o alle 18;
+- Short di Samaritan e di Motori: hook che si capisce nei primi 2 secondi, niente intro, più corti (sotto i 25 s rendono di più: dati dell'08/12), orari scelti dai dati. Le modifiche al codice vanno in PR: quelle di samaritan-notizie le unisci tu se i test sono verdi, quelle di samaritan_v2 le unisce Davide.
