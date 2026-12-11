@@ -204,10 +204,42 @@ def html_banner(cfg, a) -> str:
             '<p class="nota-aff">Pubblicità con link affiliato.</p></div>')
 
 
+# Articoli Motori senza un prodotto preciso: l'accessorio Amazon che parla dello
+# stesso argomento (vince il primo che compare). Stessa lista in app.js
+# (ACCESSORI_MOTORI) e in samaritan_v2/samaritan-notizie link_pertinenti.py.
+ACCESSORI_MOTORI = [
+    (r"dash ?cam|telecamera per auto", "dashcam auto"),
+    (r"catene|neve|ghiaccio", "catene neve auto"),
+    (r"pressione|gonfi|compressore", "compressore portatile auto"),
+    (r"gomm|pneumatic|invernal|quattro stagioni|4 stagioni", "manometro pressione pneumatici"),
+    (r"colonnin|ricaric|wallbox|elettric|plug.?in|ibrid", "cavo ricarica auto elettrica tipo 2"),
+    (r"batteri|avviament|booster", "avviatore batteria auto portatile"),
+    (r"carplay|android auto|navigator|infotainment", "adattatore carplay wireless"),
+    (r"olio motore|tagliando|filtro", "olio motore"),
+    (r"lavaggio|pulizi|lucid|cera", "kit pulizia auto"),
+    (r"seggiolin|bambin", "seggiolino auto"),
+    (r"benzin|diesel|gasolio|carburant|pieno|consum", "accessori auto risparmio"),
+]
+
+
+def acquisto_motori(a) -> dict | None:
+    """{"tipo": "prodotto", "nome": ...} per un articolo Motori che non ne indica uno."""
+    if a.get("sezione") != "motori":
+        return None
+    testo = " ".join(str(a.get(k) or "") for k in ("titolo", "sommario")).lower()
+    for schema, cerca in ACCESSORI_MOTORI:
+        if re.search(schema, testo):
+            return {"tipo": "prodotto", "nome": cerca}
+    return None
+
+
 def html_acquisto(cfg, a) -> str:
-    """Box "Dove comprarlo" con link affiliato, solo se l'articolo indica un gioco o un prodotto."""
+    """Box "Dove comprarlo" con link affiliato, solo se l'articolo indica un gioco o un prodotto
+    (o, per i Motori, se l'argomento richiama un accessorio per l'auto)."""
     from urllib.parse import quote_plus
     x = a.get("acquisto") or {}
+    if not str(x.get("nome") or "").strip():
+        x = acquisto_motori(a) or {}
     nome = str(x.get("nome") or "").strip()
     if not nome:
         return ""
