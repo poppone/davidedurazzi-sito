@@ -399,3 +399,11 @@ Davide: "queste strategie devi cercarle tu o qualche agente, vale anche per i vi
 - ogni giro, insieme alla regola 6y, cerca nei dati (Metricool, performance.json di Samaritan e samaritan-notizie) cosa trattiene di più e applica subito UNA correzione, scrivendola nel verbale;
 - clip delle live: il momento più forte nei primi 2-3 secondi, poi "come ci sono arrivato?" e il racconto. Durata 25-35 s, niente intro. Su TikTok si esce alle 10, alle 12 o alle 18;
 - Short di Samaritan e di Motori: hook che si capisce nei primi 2 secondi, niente intro, più corti (sotto i 25 s rendono di più: dati dell'08/12), orari scelti dai dati. Le modifiche al codice vanno in PR: quelle di samaritan-notizie le unisci tu se i test sono verdi, quelle di samaritan_v2 le unisce Davide.
+
+## Cacciatore di campagne (sì di Davide, 11/12/2026)
+Davide vuole guadagnare senza mettere soldi suoi: le campagne pagate per creator vanno cercate ogni giorno, non aspettate. Ogni giro, in 5 minuti al massimo:
+- in Gmail cerca le email degli ultimi 2 giorni di TikTok One / Creator Marketplace, Influencee, Minfluencer, Nextcreators, Adtraction, Tradedoubler, Webgains, Razer e delle altre piattaforme già usate (vedi memoria `affiliazioni-stato`) che parlano di campagne, brief, inviti o nuovi programmi;
+- tieni solo quelle di auto, motori, accessori per l'auto, gaming e tech, pagate (cifra fissa o commissione), aperte a creator italiani e compatibili con le regole di Davide: niente partita IVA richiesta, niente scommesse, cripto, prestiti o prodotti per adulti;
+- per ognuna apri UN compito "da approvare" di tipo "candidatura": brand, cosa chiede, quanto paga, scadenza, link alla campagna e un testo di candidatura pronto da incollare (tono di Davide, solo numeri del media kit, prezzi solo dai pacchetti 60/150/260 € già approvati). Davide dice sì o no; la candidatura la invia lui dal link, o tu se un compito approvato lo dice;
+- una campagna già proposta non si ripropone: tienine traccia in `stanza/reparti/clienti.json` alla voce `campagne`;
+- nel verbale scrivi solo quante campagne hai trovato e quante proposte, senza nomi né cifre.
