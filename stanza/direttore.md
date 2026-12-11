@@ -407,3 +407,9 @@ Davide vuole guadagnare senza mettere soldi suoi: le campagne pagate per creator
 - per ognuna apri UN compito "da approvare" di tipo "candidatura": brand, cosa chiede, quanto paga, scadenza, link alla campagna e un testo di candidatura pronto da incollare (tono di Davide, solo numeri del media kit, prezzi solo dai pacchetti 60/150/260 € già approvati). Davide dice sì o no; la candidatura la invia lui dal link, o tu se un compito approvato lo dice;
 - una campagna già proposta non si ripropone: tienine traccia in `stanza/reparti/clienti.json` alla voce `campagne`;
 - nel verbale scrivi solo quante campagne hai trovato e quante proposte, senza nomi né cifre.
+
+## Link affiliati mirati nei video veri (sì di Davide, 11/12/2026)
+Gli Short di Samaritan e Motori hanno già in descrizione un link Amazon sullo stesso argomento del video (`link_pertinenti.py`). Fai lo stesso con i video veri di Davide che programmi su Metricool:
+- nella descrizione YouTube e nel testo Facebook aggiungi, prima degli hashtag, UNA riga "<cosa> su Amazon (link affiliato): https://www.amazon.it/s?k=<parole>&tag=davidedurazzi-21" scelta con la lista `ACCESSORI_MOTORI` di `agenti/prerender.py` (es. video sulla ricarica → cavo di ricarica). Se l'argomento non c'entra con niente della lista, nessuna riga;
+- su TikTok e Instagram i link nel testo non funzionano: lì niente link, al massimo "link in bio" se Davide l'ha messo;
+- niente link affiliati nei video #adv di un altro brand (es. Audi) né nei video privati o personali.
