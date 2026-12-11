@@ -359,8 +359,33 @@
   }
 
   // Box "Dove comprarlo": link affiliato solo se l'articolo indica un gioco o un prodotto
+  // Articoli Motori senza un prodotto preciso: l'accessorio Amazon sullo stesso argomento
+  // (stessa lista di ACCESSORI_MOTORI in agenti/prerender.py; vince il primo che compare)
+  var ACCESSORI_MOTORI = [
+    [/dash ?cam|telecamera per auto/, "dashcam auto"],
+    [/catene|neve|ghiaccio/, "catene neve auto"],
+    [/pressione|gonfi|compressore/, "compressore portatile auto"],
+    [/gomm|pneumatic|invernal|quattro stagioni|4 stagioni/, "manometro pressione pneumatici"],
+    [/colonnin|ricaric|wallbox|elettric|plug.?in|ibrid/, "cavo ricarica auto elettrica tipo 2"],
+    [/batteri|avviament|booster/, "avviatore batteria auto portatile"],
+    [/carplay|android auto|navigator|infotainment/, "adattatore carplay wireless"],
+    [/olio motore|tagliando|filtro/, "olio motore"],
+    [/lavaggio|pulizi|lucid|cera/, "kit pulizia auto"],
+    [/seggiolin|bambin/, "seggiolino auto"],
+    [/benzin|diesel|gasolio|carburant|pieno|consum/, "accessori auto risparmio"]
+  ];
+  function acquistoMotori(a) {
+    if (a.sezione !== "motori") return null;
+    var t = ((a.titolo || "") + " " + (a.sommario || "")).toLowerCase();
+    for (var i = 0; i < ACCESSORI_MOTORI.length; i++) {
+      if (ACCESSORI_MOTORI[i][0].test(t)) return { tipo: "prodotto", nome: ACCESSORI_MOTORI[i][1] };
+    }
+    return null;
+  }
   function acquisto(a) {
-    var x = a.acquisto || {}, nome = String(x.nome || "").trim(), url = "", dove = "";
+    var x = a.acquisto || {};
+    if (!String(x.nome || "").trim()) x = acquistoMotori(a) || {};
+    var nome = String(x.nome || "").trim(), url = "", dove = "";
     if (!nome) return "";
     if (x.tipo === "gioco" && S.instantGaming) { url = "https://www.instant-gaming.com/it/ricerca/?query=" + encodeURIComponent(nome) + "&igr=" + encodeURIComponent(S.instantGaming); dove = "Instant Gaming"; }
     else if (x.tipo === "link" && /^https:\/\//.test(x.url || "")) { url = x.url; dove = String(x.dove || "il sito del negozio"); }
