@@ -391,7 +391,7 @@ poppone/davidedurazzi-sito: sono le regole e la squadra.
 
 ## Partenza puntuale di Motori in 60 secondi (10/11/2026, Davide: "è il più produttivo, fallo bene")
 I cron di GitHub arrivano con ore di ritardo. Il 9/11 Motori è rimasto senza Short. Ogni giro del mattino, quindi:
-- lancia le due uscite del giorno con `gh api -X POST repos/poppone/samaritan-notizie/actions/workflows/samaritan.yml/dispatches -f ref=main -f "inputs[slot]=1"` e poi la stessa cosa con `slot=2`. Pubblicano alle 12:00 e alle 14:00 con publishAt, e il freno anti-doppioni ferma i cron quando arrivano;
+- lancia le due uscite del giorno con `gh api -X POST repos/poppone/samaritan-notizie/actions/workflows/samaritan.yml/dispatches -f ref=main -f "inputs[slot]=1"` e poi la stessa cosa con `slot=2`. Pubblicano alle 12:00 e alle 18:00 (dal 11/12, PR #34 di samaritan-notizie) con publishAt, e il freno anti-doppioni ferma i cron quando arrivano;
 - controlla in `cronologia_trend.json` che il giorno prima ci siano 2 voci. Se ne manca una, scrivilo nel verbale con il motivo preso dal log della run (per esempio uno script scartato dal controllo anti-invenzioni).
 
 ## Strategie virali da soli (regola fissa di Davide, 08/12/2026)
