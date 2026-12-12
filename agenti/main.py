@@ -95,7 +95,11 @@ def main() -> None:
             continue
         art = agenti.redattore(tema, fonti)
         verifica = agenti.critico(art, fonti)
-        if not verifica.get("ok", False) and verifica.get("problemi"):
+        # Fino a due riscritture: il 12/12/2026 tutte e 3 le bozze avevano
+        # ancora una nota del Critico dopo la prima, e nessun articolo è uscito.
+        for _ in range(2):
+            if verifica.get("ok", False) or not verifica.get("problemi"):
+                break
             print(f"[critico] riscrivo '{art.get('titolo')}'")
             art = agenti.redattore(tema, fonti, verifica["problemi"])
             verifica = agenti.critico(art, fonti)

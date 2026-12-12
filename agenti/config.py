@@ -27,13 +27,15 @@ PAUSA_TRA_CHIAMATE = 7
 
 # Palinsesto settimanale (0 = lunedì ... 6 = domenica).
 PALINSESTO = {
-    0: ["tecnologia", "motori"],
-    1: ["gaming", "ai"],
-    2: ["motori", "tecnologia"],
-    3: ["ai", "gaming"],
-    4: ["motori", "gaming"],
-    5: ["tecnologia", "ai"],
-    6: ["libero", "motori"],
+    # Motori ogni giorno (12/12/2026): è il tema dei canali che crescono e
+    # l'unico articolo letto da Google nell'ultimo mese era di auto.
+    0: ["motori", "tecnologia"],
+    1: ["motori", "gaming"],
+    2: ["motori", "ai"],
+    3: ["motori", "gaming"],
+    4: ["motori", "tecnologia"],
+    5: ["motori", "ai"],
+    6: ["motori", "libero"],
 }
 
 # Finestra temporale delle notizie (ore)
