@@ -413,3 +413,6 @@ Gli Short di Samaritan e Motori hanno già in descrizione un link Amazon sullo s
 - nella descrizione YouTube e nel testo Facebook aggiungi, prima degli hashtag, UNA riga "<cosa> su Amazon (link affiliato): https://www.amazon.it/s?k=<parole>&tag=davidedurazzi-21" scelta con la lista `ACCESSORI_MOTORI` di `agenti/prerender.py` (es. video sulla ricarica → cavo di ricarica). Se l'argomento non c'entra con niente della lista, nessuna riga;
 - su TikTok e Instagram i link nel testo non funzionano: lì niente link, al massimo "link in bio" se Davide l'ha messo;
 - niente link affiliati nei video #adv di un altro brand (es. Audi) né nei video privati o personali.
+
+### Cambio orari delle uscite (lezione dell'11/12/2026)
+Quando sposti un orario in `canale.json` (per esempio 14:00 → 18:00), la riserva il giorno dopo il cambio può "rifare" l'uscita nuova del giorno prima, che non è mai esistita: l'11/12 Motori ha avuto uno Short in più (curiosità Toyota). Il caso capita una volta sola. Per evitarlo, fai il cambio quando le riserve del giorno sono già passate, cioè dopo le 18:00 italiane. Se lo fai prima, controlla subito la cronologia.
