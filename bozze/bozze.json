@@ -1,6 +1,118 @@
 [
   {
     "approvato": false,
+    "scartare": false,
+    "slug": "guida-assistita-tesla-cresce-lo-scetticismo-20261212",
+    "titolo": "Guida assistita Tesla: cresce lo scetticismo",
+    "sezione": "motori",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-12",
+    "sommario": "Un sondaggio su più di 5.000 cittadini mostra un calo del consenso in Olanda e Belgio, mentre in Europa resta al 52%.",
+    "testo": [
+      "Secondo HDmotori, un'indagine commissionata da Reuters e realizzata da Caliber su oltre 5.000 persone ha rilevato che il 52% degli intervistati in Europa è favorevole alla guida assistita di Tesla.",
+      "Tuttavia, nei Paesi dove la tecnologia è già presente, come Olanda e Belgio, il sostegno scende rispettivamente al 42% e al 44%, segnalando un aumento dello scetticismo.",
+      "Il dato suggerisce che la percezione della guida assistita può variare a seconda dell'esperienza diretta sul territorio, ma il motivo preciso di questo cambiamento non è stato spiegato nella fonte.",
+      "Perché questo risultato conti per le persone non è stato specificato; al momento non è ancora noto quali siano le implicazioni per gli utenti.",
+      "Rimane da capire se lo scetticismo crescerà ulteriormente e quali fattori influenzeranno le opinioni future, dato che la fonte non fornisce ulteriori dettagli."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: Guida assistita Tesla: c’è più scetticismo proprio dove è già su strada",
+        "url": "https://www.hdmotori.it/guida-assistita-tesla-sondaggio/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sulla guida assistita di Tesla?",
+      "Ritenete che l'esperienza diretta influisca sul livello di fiducia nella tecnologia?",
+      "Cosa dovrebbe fare Tesla per ridurre lo scetticismo in paesi come Olanda e Belgio?"
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che l’aumento dello scetticismo verso la guida assistita di Tesla, evidenziato dal calo di consenso in Olanda e Belgio, renda pericoloso l’uso di queste tecnologie sulla strada?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Il sondaggio Caliber per Reuters indica che il consenso alla guida assistita di Tesla è sceso al 42 % in Olanda e al 44 % in Belgio, segnale di una percezione di rischio più alta.",
+        "Una fiducia ridotta può indurre gli utenti a usare la tecnologia in modo improprio o a sottovalutarne i limiti, aumentando il potenziale di incidenti.",
+        "Il crescente scetticismo spinge le autorità a intensificare i controlli e a valutare restrizioni, dimostrando che la sicurezza non è ancora ritenuta pienamente garantita."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Il medesimo sondaggio mostra che il 52 % dei cittadini europei mantiene un’opinione favorevole sulla guida assistita di Tesla, indicando un’accettazione complessiva nonostante le variazioni locali.",
+        "Il calo al 42 % e 44 % in Olanda e Belgio resta al di sotto della maggioranza, suggerendo che la maggior parte degli utenti non percepisce un pericolo immediato.",
+        "Le funzioni di assistenza di Tesla ricevono aggiornamenti software continui e sono sottoposte a test di sicurezza, mantenendo il livello di rischio sotto controllo indipendentemente dal cambiamento di opinione."
+      ]
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "gpt-6-3-astra-secondo-un-leaker-openai-presentera-il-modello-oggi-20261212",
+    "titolo": "GPT-6.3 Astra: secondo un leaker, OpenAI presenterà il modello oggi",
+    "sezione": "ai",
+    "rubrica": "",
+    "data": "2026-12-12",
+    "sommario": "Secondo Punto Informatico, il leaker @icedritual anticipa il debutto di GPT-6.3 Astra per venerdì 11 dicembre. Non ci sono conferme ufficiali da parte di OpenAI.",
+    "testo": [
+      "Secondo Punto Informatico, il leaker @icedritual ha affermato che OpenAI presenterà il modello GPT-6.3 Astra venerdì 11 dicembre. La fonte cita direttamente l'utente di social media come origine dell'informazione.",
+      "Al momento, non sono disponibili ulteriori dettagli tecnici o specifiche sul nuovo modello nelle fonti fornite. L'articolo si basa esclusivamente sulla dichiarazione del leaker.",
+      "Non è ancora noto se OpenAI abbia confermato ufficialmente la data o la presenza di questo modello nella propria roadmap. Le informazioni restano quindi non verificate dalla società.",
+      "Per le persone interessate all'intelligenza artificiale, l'eventuale debutto di un modello con questa nomenclatura potrebbe segnare un aggiornamento significativo, ma senza conferme ufficiali non è possibile stabilire con certezza l'effettiva uscita."
+    ],
+    "fonti": [
+      {
+        "nome": "Punto Informatico: GPT-6.3 Astra di OpenAI: oggi il debutto?",
+        "url": "https://www.punto-informatico.it/gpt-6-3-astra-openai-ogg-debutto/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Avete visto altre notizie su GPT-6.3 Astra?",
+      "Cosa vi aspettate da un possibile nuovo modello OpenAI?",
+      "Seguite i leaker per le notizie tech o preferite le fonti ufficiali?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "metro-2039-data-di-uscita-confermata-per-il-4-febbraio-2027-20261212",
+    "titolo": "Metro 2039: data di uscita confermata per il 4 febbraio 2027",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-12",
+    "sommario": "Il nuovo trailer cinematografico mostrato ai The Game Awards annuncia la data di lancio per il 4 febbraio 2027. È disponibile anche una versione estesa del trailer.",
+    "testo": [
+      "Il nuovo capitolo della saga Metro, intitolato Metro 2039, è stato presentato durante i The Game Awards con un trailer cinematografico che conferma la data di uscita per il 4 febbraio 2027, secondo quanto riportato da Spaziogames.",
+      "Prima della presentazione, Deep Silver aveva già comunicato l’arrivo del gioco; il trailer è stato poi approfondito da IGN Italia, che ha pubblicato una versione estesa del cortometraggio, definita “fantastica” e più immersiva nell’oscurità.",
+      "Perché questa data sia rilevante per i giocatori non è stato specificato nelle fonti disponibili; al momento non è noto quale impatto avrà sul pubblico.",
+      "Rimane da capire quali ulteriori dettagli sul gameplay, le piattaforme supportate o eventuali contenuti aggiuntivi saranno rivelati nei prossimi mesi, poiché le fonti non forniscono ulteriori informazioni."
+    ],
+    "fonti": [
+      {
+        "nome": "Spaziogames: Metro 2039 sta arrivando: ecco quando uscirà",
+        "url": "https://www.spaziogames.it/notizie/metro-2039-conferma-luscita-del-4-febbraio-con-un-nuovo-trailer"
+      },
+      {
+        "nome": "IGN Italia: Metro 2039: Il trailer cinematografico in versione estesa - IGN First",
+        "url": "https://it.ign.com/metro-2039/229702/metro-2039-il-trailer-cinematografico-in-versione-estesa-ign-first"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra prima impressione del trailer cinematografico di Metro 2039?",
+      "Che aspettative avete per la data di uscita del 4 febbraio 2027?",
+      "Quali elementi del trailer esteso vi hanno colpito di più?"
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "Metro 2039"
+    }
+  },
+  {
+    "approvato": false,
     "scartare": true,
     "slug": "apple-watch-accoglie-grok-bot-l-ai-di-elon-musk-20261212",
     "titolo": "Apple Watch accoglie Grok Bot, l'AI di Elon Musk",
