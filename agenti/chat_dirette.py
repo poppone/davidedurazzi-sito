@@ -6,7 +6,9 @@
 - Non risponde a niente altro: le domande vere le raccoglie per Davide. In onda
   le vede nel pannello overlay/domande.html (dock di OBS); a fine diretta le
   salva in stanza/chat/AAAA-MM-GG.json per il verbale di Finch.
-- Ignora i comandi (!si, !no, !apri...) che servono all'overlay del
+- Ricorda il canale Telegram delle offerte ogni 30 minuti e risponde ai
+  comandi !offerte, !telegram e !sconti.
+- Ignora gli altri comandi (!si, !no, !apri...) che servono all'overlay del
   Contraddittorio, e i messaggi di Davide e dei bot.
 
 Segreti (repo del sito): TWITCH_BOT_NOME (account del bot, minuscolo) e
@@ -40,6 +42,8 @@ TOKEN = os.environ.get("TWITCH_BOT_TOKEN", "").removeprefix("oauth:")
 DURATA_MAX = int(os.environ.get("DURATA_MINUTI", "240")) * 60
 ATTESA_RIPETIZIONE = 180   # la stessa risposta al massimo ogni 3 minuti
 ATTESA_GLOBALE = 20        # e al massimo un messaggio del bot ogni 20 secondi
+PROMEMORIA_OGNI = 30 * 60  # ogni 30 minuti ricorda il canale Telegram delle offerte
+COMANDI_OFFERTE = ("!offerte", "!telegram", "!sconti")
 ROMA = ZoneInfo("Europe/Rome")
 GIORNO_LIVE, ORA_LIVE = 1, (21, 30)  # martedì (lunedì = 0) alle 21:30, come config.js
 
@@ -57,8 +61,14 @@ def contiene(testo: str, chiave: str) -> bool:
     return re.search(r"(?<![a-z0-9])" + re.escape(chiave) + r"(?![a-z0-9])", testo) is not None
 
 
+def voce_faq(id_voce: str) -> dict | None:
+    return next((v for v in FAQ["voci"] if v["id"] == id_voce), None)
+
+
 def risposta_per(messaggio: str) -> dict | None:
     t = normalizza(messaggio)
+    if t.split(" ")[0] in COMANDI_OFFERTE:
+        return voce_faq("offerte")
     if t.startswith("!"):
         return None
     if not any(contiene(t, p) for p in FAQ["parole_domanda"]):
@@ -151,6 +161,7 @@ def main() -> None:
     ultima_voce: dict[str, float] = {}
     ultimo_invio = 0.0
     inizio = time.time()
+    ultimo_promemoria = inizio  # il primo promemoria dopo 30 minuti di diretta
     visto_live, ultimo_controllo, offline_da = False, 0.0, None
     tw = Twitch()
     print(f"Collegato alla chat di #{CANALE} come {BOT}.")
@@ -170,6 +181,10 @@ def main() -> None:
                     if ora - offline_da > 20 * 60:
                         print("La diretta è finita da 20 minuti.")
                         break
+            promemoria = voce_faq("offerte")
+            if promemoria and ora - ultimo_promemoria > PROMEMORIA_OGNI and ora - ultimo_invio > ATTESA_GLOBALE:
+                tw.scrivi(f"{FAQ['prefisso']}{promemoria['risposta']}")
+                ultimo_promemoria = ultimo_invio = ora
             if riga is None:
                 continue
             if riga.startswith("PING"):
