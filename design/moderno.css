@@ -80,3 +80,14 @@ body[data-page=articolo] .form-commento input:focus,body[data-page=articolo] .fo
   #articoli .lista li+li a:hover{transform:none!important}
   ::view-transition-old(root),::view-transition-new(root){animation:none}
 }
+
+/* ---------- Riquadro canale Telegram delle offerte ---------- */
+.tg-box{margin:2rem 0 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:.9rem 1.1rem;align-items:center;padding:1.2rem 1.3rem;border-radius:18px;border:1px solid transparent;
+  background:radial-gradient(420px 200px at 0% 0%,rgba(42,171,238,.22),transparent 70%) padding-box,linear-gradient(180deg,rgba(18,27,58,.8),rgba(9,14,32,.8)) padding-box,
+  linear-gradient(125deg,rgba(42,171,238,.8),rgba(42,171,238,.1) 45%,rgba(255,138,76,.5)) border-box;color:#EEF1F8;text-align:left}
+.tg-ico{width:2.8rem;height:2.8rem;border-radius:50%;display:grid;place-items:center;font-size:1.3rem;background:#2AABEE;color:#fff;box-shadow:0 0 22px -4px rgba(42,171,238,.9)}
+.tg-box h2,.tg-box h3{margin:0 0 .25rem;font:800 1.15rem/1.2 var(--sans);color:#F4F6FB}
+.tg-box p{margin:0;color:#C9D1E6;font-size:.98rem;line-height:1.5}
+.tg-box .btn,.art .tg-box .btn.pieno{grid-column:1/-1;justify-self:start;background:#2AABEE;border-color:transparent;color:#fff}
+.tg-box .btn:hover,.art .tg-box .btn.pieno:hover{background:#229ED9;box-shadow:0 10px 26px -10px rgba(42,171,238,.9)}
+@media (min-width:760px){.tg-box{grid-template-columns:auto 1fr auto}.tg-box .btn{grid-column:auto;justify-self:end}}
