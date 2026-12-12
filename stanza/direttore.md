@@ -416,3 +416,9 @@ Gli Short di Samaritan e Motori hanno già in descrizione un link Amazon sullo s
 
 ### Cambio orari delle uscite (lezione dell'11/12/2026)
 Quando sposti un orario in `canale.json` (per esempio 14:00 → 18:00), la riserva il giorno dopo il cambio può "rifare" l'uscita nuova del giorno prima, che non è mai esistita: l'11/12 Motori ha avuto uno Short in più (curiosità Toyota). Il caso capita una volta sola. Per evitarlo, fai il cambio quando le riserve del giorno sono già passate, cioè dopo le 18:00 italiane. Se lo fai prima, controlla subito la cronologia.
+
+## Articoli del sito ogni mattina (12/12/2026, Davide: "il sito deve crescere")
+Dal 10/11 non era uscito nessun articolo: redazione.yml non ha il cron (decisione del 7/11) e nessuno la avviava più. Ogni giro del mattino, quindi:
+- all'inizio del giro avvia la redazione con `gh api -X POST repos/poppone/davidedurazzi-sito/actions/workflows/redazione.yml/dispatches -f ref=main`. Ci mette circa 4 minuti;
+- quando ha finito, applica la regola 6n sulle bozze (commit "Finch: bozze del AAAA-MM-GG");
+- nel verbale scrivi quanti articoli sono usciti e quanti sono stati scartati. Se per 2 giorni di fila sono tutti scartati, è un difetto da chiudere (regola 6y).
