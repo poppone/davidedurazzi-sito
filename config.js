@@ -48,7 +48,8 @@ window.SITE = {
   // "fino" (AAAA-MM-GG) = ultimo giorno in cui il banner si vede: serve per quelli del Black Friday.
   bannerTech: [
     { link: "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=159138&url_id=858", img: "/assets/banner/nordvpn-728x90.png", alt: "NordVPN: risparmia fino al 78% + 3 mesi extra" },
-    { link: "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=159138&url_id=858", img: "/assets/banner/nordvpn-bf-800x600.jpg", alt: "NordVPN, offerta Black Friday", fino: "2026-12-01" }
+    { link: "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=159138&url_id=858", img: "/assets/banner/nordvpn-bf-800x600.jpg", alt: "NordVPN, offerta Black Friday", fino: "2026-12-01" },
+    { link: "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=159138&url_id=858", img: "/assets/banner/nordvpn-natale-800x600.jpg", alt: "NordVPN, offerta di Natale: -78% + 3 mesi extra", fino: "2027-01-06" }
   ],
 
   // Donazioni: link alla tua pagina Ko-fi o PayPal.me (lascia "" per nasconderle)
