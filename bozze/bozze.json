@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "guida-assistita-tesla-cresce-lo-scetticismo-20261212",
     "titolo": "Guida assistita Tesla: cresce lo scetticismo",
@@ -47,7 +47,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "gpt-6-3-astra-secondo-un-leaker-openai-presentera-il-modello-oggi-20261212",
     "titolo": "GPT-6.3 Astra: secondo un leaker, OpenAI presenterà il modello oggi",
@@ -76,7 +76,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "metro-2039-data-di-uscita-confermata-per-il-4-febbraio-2027-20261212",
     "titolo": "Metro 2039: data di uscita confermata per il 4 febbraio 2027",
