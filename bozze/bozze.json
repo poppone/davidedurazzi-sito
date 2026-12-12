@@ -1,7 +1,7 @@
 [
   {
     "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "apple-watch-accoglie-grok-bot-l-ai-di-elon-musk-20261212",
     "titolo": "Apple Watch accoglie Grok Bot, l'AI di Elon Musk",
     "sezione": "tecnologia",
@@ -36,7 +36,7 @@
   },
   {
     "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "chatgpt-avverte-di-un-ictus-l-ai-salva-una-vita-20261212",
     "titolo": "ChatGPT avverte di un ictus: l'AI salva una vita",
     "sezione": "ai",
@@ -86,7 +86,7 @@
   },
   {
     "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "metro-2039-uscita-confermata-per-il-4-febbraio-2027-20261212",
     "titolo": "Metro 2039: uscita confermata per il 4 febbraio 2027",
     "sezione": "gaming",
