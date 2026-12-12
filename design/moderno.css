@@ -1,0 +1,82 @@
+/* ==========================================================
+   Stile moderno 2026 (Finch, 12/12/2026)
+   Si carica DOPO plancia.css e kit.css: aggiunge, non toglie.
+   La rete e le animazioni esistenti restano come sono.
+   ========================================================== */
+
+/* Passaggio morbido tra le pagine (View Transitions, dove il browser lo sa fare) */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+
+/* Grana leggera sopra lo sfondo: dà materia al nero */
+body::before{content:"";position:fixed;inset:-50%;z-index:0;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- Home: titolo con luce che scorre ---------- */
+.pl-nome span:first-child{background:linear-gradient(100deg,#EEF1F8 0%,#EEF1F8 40%,#AFC0FF 50%,#EEF1F8 60%,#EEF1F8 100%);background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:luce-nome 7s ease-in-out 1.6s infinite}
+@keyframes luce-nome{0%,55%{background-position:100% 0}100%{background-position:-50% 0}}
+
+/* ---------- Home: articoli a "bento" ---------- */
+#articoli .lista li{--mx:50%;--my:0%}
+/* il primo articolo resta la scheda grande già esistente: le regole sotto valgono dal secondo */
+#articoli .lista li+li a{border-radius:18px;padding:1.25rem 1.25rem 1.5rem;
+  background:radial-gradient(420px circle at var(--mx) var(--my),color-mix(in srgb,var(--sez) 16%,transparent),transparent 62%) padding-box,
+             linear-gradient(180deg,rgba(18,27,58,.55),rgba(9,14,32,.55)) padding-box;
+  border:1px solid var(--line);transition:border-color .25s,transform .25s,box-shadow .3s}
+#articoli .lista li+li a::before{left:1.25rem;right:1.25rem;width:auto;top:-1px;transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+#articoli .lista li+li a:hover,#articoli .lista li+li a:focus-visible{border-color:color-mix(in srgb,var(--sez) 55%,transparent);transform:translateY(-3px)!important;
+  box-shadow:0 24px 50px -28px color-mix(in srgb,var(--sez) 80%,transparent)}
+#articoli .lista li+li a:hover::before,#articoli .lista li+li a:focus-visible::before{transform:scaleX(1)}
+#articoli .lista li{border-top:0}
+#articoli .lista{column-gap:1rem;row-gap:1rem}
+
+/* ---------- Pagina articolo: foglio scuro, come il resto del sito ---------- */
+.art{background:radial-gradient(700px 320px at 0% 0%,rgba(123,151,255,.12),transparent 70%) padding-box,
+  radial-gradient(600px 300px at 100% 100%,rgba(255,138,76,.08),transparent 70%) padding-box,
+  linear-gradient(180deg,#0E1530,#0A1022) padding-box,var(--bordo-luce) border-box;
+  border:1px solid transparent;color:#EEF1F8;
+  box-shadow:0 60px 120px -60px rgba(47,85,228,.6);
+  --muted:#A3AECB;--line:rgba(150,170,255,.16);--tesi:#7B97FF;--anti:#FF8A4C;--ink:#EEF1F8;--paper:#121A3A;color-scheme:dark}
+.art .back{color:#9DB2FF}
+.art .back:hover{color:#fff}
+.art .meta{color:#A3AECB}
+.art h1{color:#F4F6FB;font-size:clamp(2.1rem,5.6vw,3.9rem)}
+.art .som{color:#C9D1E6}
+.art .corpo p{color:#DCE2F0}
+.art .corpo a{color:#9DB2FF;text-underline-offset:3px}
+.art .corpo h2,.art .corpo h3{color:#F4F6FB}
+.art .btn{color:#EEF1F8;background:rgba(14,21,48,.6);border-color:rgba(150,170,255,.3)}
+.art .btn:hover{border-color:#7B97FF;background:rgba(123,151,255,.12);box-shadow:0 0 24px -8px rgba(123,151,255,.8)}
+.art .btn.pieno{background:#2F55E4;color:#fff}
+body[data-page=articolo] .fonti{border-top-color:var(--line)}
+body[data-page=articolo] .fonti li a{background:rgba(14,21,48,.7);border-color:rgba(150,170,255,.22);color:#EEF1F8}
+body[data-page=articolo] .fonti li a:hover{border-color:#7B97FF}
+body[data-page=articolo] .acquisto,body[data-page=articolo] .form-commento,body[data-page=articolo] .risposta{background:rgba(14,21,48,.7);border-color:rgba(150,170,255,.22)}
+body[data-page=articolo] .commenti{border-top-color:var(--line)}
+body[data-page=articolo] .commento{border-bottom-color:var(--line)}
+body[data-page=articolo] .etichetta{border-color:var(--line)}
+body[data-page=articolo] .form-commento input,body[data-page=articolo] .form-commento textarea{background:#070B18;border-color:rgba(150,170,255,.25);color:#EEF1F8}
+body[data-page=articolo] .form-commento input:focus,body[data-page=articolo] .form-commento textarea:focus{outline:2px solid #7B97FF;outline-offset:1px}
+.art .duello{margin-inline:0}
+
+/* "Leggi anche": prima i titoli erano quasi invisibili */
+.leggi-anche h2{color:#F4F6FB}
+.leggi-anche .lista h3{color:#E6EAF5}
+.leggi-anche .lista a:hover h3{color:#fff}
+
+/* Barra di lettura in cima: più visibile, con bagliore */
+.progress{height:3px;box-shadow:0 0 14px rgba(123,151,255,.9),0 0 4px rgba(255,138,76,.8)}
+
+/* L'articolo entra con una dissolvenza, una volta sola */
+@media (prefers-reduced-motion:no-preference){
+  .art{animation:foglio .6s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes foglio{from{opacity:0;transform:translateY(18px) scale(.99)}to{opacity:1;transform:none}}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .pl-nome span:first-child{animation:none;background:none;color:var(--ink)}
+  #articoli .lista li+li a{transition:none}
+  #articoli .lista li+li a:hover{transform:none!important}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+}
