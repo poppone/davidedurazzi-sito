@@ -233,6 +233,10 @@ def acquisto_motori(a) -> dict | None:
     return None
 
 
+# Riquadro del canale Telegram delle offerte (uguale a quello di app.js)
+TELEGRAM_BOX = ('<div class="tg-box"><span class="tg-ico" aria-hidden="true">&#9992;</span><div><h2>Offerte auto e gaming ogni giorno</h2><p>Gli sconti migliori su accessori auto e videogiochi, scelti ogni giorno e gratis sul canale Telegram.</p></div><a class="btn pieno" href="https://t.me/offerteautogaming" target="_blank" rel="noopener">Entra nel canale</a></div>')
+
+
 def html_acquisto(cfg, a) -> str:
     """Box "Dove comprarlo" con link affiliato, solo se l'articolo indica un gioco o un prodotto
     (o, per i Motori, se l'argomento richiama un accessorio per l'auto)."""
@@ -337,7 +341,7 @@ def pagina_articolo(cfg, a, modello: str, articoli=()) -> str:
         f'<nav class="briciole" aria-label="Percorso"><a href="/">Home</a>{nav_sez}</nav>'
         f'<p class="meta">{meta}</p>'
         f'<h1>{e(a.get("titolo"))}</h1><p class="meta firma">{FIRMA}</p>'
-        f'{som}{duello}<div class="corpo">{corpo}</div>{blocco_fonti}{html_acquisto(cfg, a)}{html_banner(cfg, a)}'
+        f'{som}{duello}<div class="corpo">{corpo}</div>{blocco_fonti}{html_acquisto(cfg, a)}{TELEGRAM_BOX}{html_banner(cfg, a)}'
         '<div class="acts" style="margin-top:2rem"><a class="btn pieno" href="/#diretta">'
         '<span class="dot" aria-hidden="true"></span>Ne parliamo in diretta</a></div>'
         + html_leggi_anche(cfg, a, articoli) +

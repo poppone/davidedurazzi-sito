@@ -436,7 +436,7 @@
         '<div class="corpo">' + (a.testo || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
         (fonti.length ? '<div class="fonti"><h2>Fonti</h2><ul>' + fonti.map(function (f) {
           return '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nome || f.url) + "</a></li>";
-        }).join("") + "</ul></div>" : "") + acquisto(a) + bannerSezione(a.sezione) +
+        }).join("") + "</ul></div>" : "") + acquisto(a) + '<div class="tg-box"><span class="tg-ico" aria-hidden="true">&#9992;</span><div><h2>Offerte auto e gaming ogni giorno</h2><p>Gli sconti migliori su accessori auto e videogiochi, scelti ogni giorno e gratis sul canale Telegram.</p></div><a class="btn pieno" href="https://t.me/offerteautogaming" target="_blank" rel="noopener">Entra nel canale</a></div>' + bannerSezione(a.sezione) +
         '<div class="acts" style="margin-top:2rem"><a class="btn pieno" href="/#diretta"><span class="dot" aria-hidden="true"></span>Ne parliamo in diretta</a></div>' +
         '<section class="commenti" id="commenti"><h2>Commenti</h2><div id="listaCommenti"><p class="meta">Caricamento dei commenti.</p></div>' +
         '<form class="form-commento" id="formCommento"><h3>Dì la tua</h3>' +
