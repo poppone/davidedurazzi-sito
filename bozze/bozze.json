@@ -1,1 +1,125 @@
-[]
+[
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "apple-watch-accoglie-grok-bot-l-ai-di-elon-musk-20261212",
+    "titolo": "Apple Watch accoglie Grok Bot, l'AI di Elon Musk",
+    "sezione": "tecnologia",
+    "rubrica": "",
+    "data": "2026-12-12",
+    "sommario": "Secondo HDblog, l'AI Grok Bot di Elon Musk arriverà sui nuovi Apple Watch, ampliando le potenzialità dello smartwatch.",
+    "testo": [
+      "HDblog riporta che Apple sta per introdurre Grok Bot, l'intelligenza artificiale di Elon Musk, all'interno del suo smartwatch più recente. L'annuncio indica un nuovo passo verso l'integrazione di assistenti AI direttamente al polso.",
+      "Per gli utenti, la presenza di Grok Bot potrebbe significare un accesso più immediato a risposte intelligenti, traduzioni o suggerimenti contestuali, sfruttando la praticità del dispositivo indossabile. Una AI più avanzata sullo smartwatch può rendere più fluide le interazioni quotidiane senza dover ricorrere al telefono per ogni operazione.",
+      "Rimane però da capire quando esattamente Grok Bot sarà disponibile, quali saranno le sue funzionalità precise e come si integrerà con le app già presenti su watchOS. Inoltre, non sono ancora note le implicazioni in termini di costi aggiuntivi o di gestione della privacy dei dati, aspetti che gli utenti vorranno chiarire prima di adottare la nuova funzionalità."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: Apple Watch si fa ancora più smart: arriva Grok Bot",
+        "url": "https://www.hdblog.it/indossabili/articoli/n679988/apple-watch-ancora-piu-smart-grok-bot/"
+      }
+    ],
+    "nota_critico": [
+      "L'articolo aggiunge affermazioni non presenti nella fonte, come i presunti vantaggi di una AI più avanzata per rendere \"più fluide le interazioni quotidiane\" e la riduzione dell'uso del telefono, oltre a ipotizzare costi aggiuntivi e questioni di privacy non menzionate da HDblog",
+      "Il testo contiene frasi molto simili al titolo della fonte (\"Apple Watch si fa ancora più smart: arriva Grok Bot\") senza citare direttamente la fonte, rischiando di riprodurre contenuti senza adeguata riformulazione",
+      "Le domande live inserite (\"Cosa vi aspettate da Grok Bot sul vostro Apple Watch?\", ecc.) non sono riportate nella notizia di HDblog e quindi non sono supportate dalla fonte"
+    ],
+    "domande_live": [
+      "Cosa vi aspettate da Grok Bot sul vostro Apple Watch?",
+      "Quali funzionalità AI vorreste vedere integrate nello smartwatch?",
+      "Pensate che un assistente AI al polso possa ridurre l'uso del telefono?"
+    ],
+    "acquisto": {
+      "tipo": "prodotto",
+      "nome": "Apple Watch"
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "chatgpt-avverte-di-un-ictus-l-ai-salva-una-vita-20261212",
+    "titolo": "ChatGPT avverte di un ictus: l'AI salva una vita",
+    "sezione": "ai",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-12",
+    "sommario": "Secondo Punto Informatico, un uomo di 60 anni ha chiesto aiuto a ChatGPT per il PC; l'AI ha notato parole confuse, ha suggerito di andare in ospedale e ha potuto evitare un grave ictus.",
+    "testo": [
+      "Un utente di sessant'anni ha digitato una richiesta di assistenza informatica a ChatGPT. Nei messaggi ha usato termini poco chiari, segno di possibile difficoltà cognitiva.",
+      "L'algoritmo ha interpretato quelle incoerenze come un possibile sintomo di ictus e ha consigliato all'utente di recarsi immediatamente al pronto soccorso, secondo la testata.",
+      "L'uomo ha seguito il suggerimento, è stato valutato in ospedale e ha ricevuto le cure necessarie, evitando conseguenze più gravi. L'episodio dimostra come l'AI possa intervenire anche fuori dal suo ambito tradizionale.",
+      "Resta da capire quanto sia affidabile un simile intervento, quali siano i limiti etici e di privacy, e come integrare queste segnalazioni con il parere di professionisti sanitari."
+    ],
+    "fonti": [
+      {
+        "nome": "Punto Informatico: Chiedeva aiuto per il PC, ChatGPT ha capito che era un ictus",
+        "url": "https://www.punto-informatico.it/chiedeva-aiuto-pc-chatgpt-ha-capito-era-ictus/"
+      }
+    ],
+    "nota_critico": [
+      "L'articolo afferma che l'uomo è stato valutato in ospedale, ha ricevuto cure e ha evitato conseguenze più gravi, ma la notizia di Punto Informatico non riporta questi dettagli sull'esito finale",
+      "Il testo aggiunge una valutazione generale (“L'episodio dimostra come l'AI possa intervenire anche fuori dal suo ambito tradizionale”) che non è presente nella fonte",
+      "Viene introdotto un commento sui limiti etici e di privacy e sull'integrazione con professionisti sanitari, anch'essi non citati nella notizia originale"
+    ],
+    "domande_live": [
+      "Avete mai chiesto a un'IA consigli su sintomi o salute?",
+      "Quali rischi vedete nell'affidarsi a ChatGPT per diagnosi mediche?",
+      "Come potrebbe evolvere l'uso dell'intelligenza artificiale nelle emergenze sanitarie?"
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che ChatGPT debba avvisare l'utente di recarsi al pronto soccorso quando rileva segnali di un possibile ictus?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Secondo il caso segnalato da Punto Informatico, ChatGPT ha riconosciuto parole confuse in un uomo di 60 anni, ha sospettato un ictus e lo ha incoraggiato a recarsi in ospedale, dimostrando la capacità dell’AI di individuare segnali di emergenza.",
+        "Un avviso tempestivo dell’AI potrebbe ridurre il tempo di intervento, elemento cruciale per l’ictus, dove ogni minuto di ritardo influisce negativamente sul recupero neurologico.",
+        "Integrare un meccanismo di allerta per sintomi gravi rafforzerebbe la responsabilità etica di ChatGPT, ponendo la sicurezza dell’utente al centro dell’esperienza."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "ChatGPT non è un professionista sanitario; fornire consigli su possibili emergenze mediche può indurre l’utente a fidarsi di informazioni non verificate e fuori dalla sua competenza.",
+        "Un avviso errato potrebbe generare allarme ingiustificato, spingendo persone sane a recarsi al pronto soccorso e sovraccaricando il sistema sanitario.",
+        "Fornire indicazioni di tipo medico espone chi gestisce il modello a responsabilità legali, rischiando di compromettere la credibilità del servizio se le segnalazioni si rivelano inesatte."
+      ]
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "metro-2039-uscita-confermata-per-il-4-febbraio-2027-20261212",
+    "titolo": "Metro 2039: uscita confermata per il 4 febbraio 2027",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-12",
+    "sommario": "Deep Silver ha fissato la data di lancio del nuovo capitolo della saga post-apocalittica. Il titolo si è mostrato con un trailer cinematografico esteso durante i The Game Awards.",
+    "testo": [
+      "Secondo quanto riportato da Spaziogames, Metro 2039 ha una data di uscita ufficiale: il 4 febbraio 2027. L'annuncio è arrivato in concomitanza con la presentazione del gioco durante i The Game Awards, evento che ha permesso di mostrare al pubblico un nuovo trailer di tipo cinematografico.",
+      "La notizia è stata accompagnata dalla pubblicazione della versione estesa del filmato promozionale, come evidenziato da IGN Italia. Questo materiale video offre uno sguardo più approfondito sull'atmosfera oscura e sulle dinamiche narrative che caratterizzeranno l'esperienza di gioco, confermando l'impegno dello studio nel costruire un mondo coerente.",
+      "Per i fan della serie, questa conferma chiude un periodo di attesa e stabilisce una tempistica chiara per l'acquisto. Il titolo si inserisce nel genere della survival horror, promettendo di approfondire le tematiche già introdotte nei capitoli precedenti della saga Metro.",
+      "Resta da capire quali piattaforme supporteranno il lancio e se saranno disponibili edizioni speciali o contenuti extra. Inoltre, non sono ancora emersi dettagli tecnici specifici sulle prestazioni o sulle novità di gameplay rispetto ai precedenti episodi."
+    ],
+    "fonti": [
+      {
+        "nome": "Spaziogames: Metro 2039 sta arrivando: ecco quando uscirà",
+        "url": "https://www.spaziogames.it/notizie/metro-2039-conferma-luscita-del-4-febbraio-con-un-nuovo-trailer"
+      },
+      {
+        "nome": "IGN Italia: Metro 2039: Il trailer cinematografico in versione estesa - IGN First",
+        "url": "https://it.ign.com/metro-2039/229702/metro-2039-il-trailer-cinematografico-in-versione-estesa-ign-first"
+      }
+    ],
+    "nota_critico": [
+      "L'articolo afferma che Metro 2039 rientra nel genere \"survival horror\", ma le fonti citate (Spaziogames e IGN Italia) non menzionano né confermano questa classificazione di genere; la serie è generalmente descritta come post‑apocalittica o sparatutto. Altre frasi come \"conferma l'impegno dello studio nel costruire un mondo coerente\" non sono supportate dalle fonti e costituiscono un'affermazione non verificata."
+    ],
+    "domande_live": [
+      "Avete già visto il trailer cinematografico esteso di Metro 2039?",
+      "Quali sono le vostre aspettative per questo nuovo capitolo della saga?",
+      "Giocate su PC, PlayStation o Xbox per questo titolo?"
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "Metro 2039"
+    }
+  }
+]
