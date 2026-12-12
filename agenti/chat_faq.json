@@ -42,6 +42,11 @@
       "id": "ai",
       "chiavi": ["sei un bot", "sei una ai", "sei un'ai", "chi risponde", "bot"],
       "risposta": "Sì, sono un assistente AI della redazione di Davide: rispondo solo alle domande pratiche, il resto lo legge lui in diretta."
+    },
+    {
+      "id": "offerte",
+      "chiavi": ["offerte", "offerta", "sconti", "sconto", "telegram", "codice sconto"],
+      "risposta": "Offerte su accessori auto e videogiochi ogni giorno, gratis sul canale Telegram: t.me/offerteautogaming"
     }
   ]
 }
