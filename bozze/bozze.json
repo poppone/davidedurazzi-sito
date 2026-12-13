@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "chris-harris-prova-un-suv-cinese-da-1-200-km-l-europa-e-indietro-di-5--20261213",
     "titolo": "Chris Harris prova un SUV cinese da 1.200 km: l'Europa è indietro di 5 anni",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "openai-presenta-gpt-6-3-astra-il-nuovo-modello-autonomo-20261213",
     "titolo": "OpenAI presenta GPT-6.3 Astra: il nuovo modello autonomo",
@@ -60,7 +60,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "god-of-war-laufey-trailer-contestato-utenti-ps5-minacciano-il-boicotta-20261213",
     "titolo": "God of War Laufey: trailer contestato, utenti PS5 minacciano il boicottaggio",
