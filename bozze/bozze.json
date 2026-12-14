@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "rivian-point-to-point-la-guida-assistita-che-sfida-tesla-20261214",
     "titolo": "Rivian Point to Point: la guida assistita che sfida Tesla",
@@ -46,7 +46,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "roadmap-2027-di-apple-record-di-nuovi-prodotti-20261214",
     "titolo": "Roadmap 2027 di Apple: record di nuovi prodotti",
@@ -75,7 +75,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "the-witcher-4-eredita-il-sistema-di-cyberpunk-cosa-aspettarsi-20261214",
     "titolo": "The Witcher 4 eredita il sistema di Cyberpunk: cosa aspettarsi",
