@@ -1,7 +1,7 @@
 [
   {
     "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "tesla-fsd-il-video-europeo-mostra-le-reazioni-agli-imprevisti-20261215",
     "titolo": "Tesla FSD: il video europeo mostra le reazioni agli imprevisti",
     "sezione": "motori",
@@ -31,7 +31,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "the-witcher-iv-batte-il-record-di-wishlist-oltre-un-milione-in-un-gior-20261215",
     "titolo": "The Witcher IV batte il record di wishlist: oltre un milione in un giorno",
@@ -80,7 +80,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "skydive-chatgpt-controlla-il-mac-in-tempo-reale-20261215",
     "titolo": "Skydive: ChatGPT controlla il Mac in tempo reale",
