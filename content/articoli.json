@@ -1,5 +1,88 @@
 [
   {
+    "slug": "skydive-chatgpt-controlla-il-mac-in-tempo-reale-20261215",
+    "titolo": "Skydive: ChatGPT controlla il Mac in tempo reale",
+    "sezione": "tecnologia",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-15",
+    "sommario": "Secondo TuttoTech, OpenAI ha lanciato Skydive, una funzione che permette a ChatGPT di osservare lo schermo del Mac e agire in tempo reale.",
+    "testo": [
+      "Secondo TuttoTech, OpenAI ha introdotto Skydive, una nuova funzionalità che consente a ChatGPT di monitorare in tempo reale ciò che appare sullo schermo del Mac.",
+      "La stessa fonte riporta che il sistema è in grado di agire al posto dell'utente, eseguendo azioni clic dopo clic.",
+      "TuttoTech sottolinea inoltre che questa modalità operativa comporta tempi di risposta drasticamente ridotti.",
+      "Le informazioni disponibili nelle fonti non specificano ulteriori dettagli tecnici o aspetti aggiuntivi oltre a quanto descritto."
+    ],
+    "fonti": [
+      {
+        "nome": "TuttoTech: OpenAI lancia Skydive: ChatGPT ora può controllare davvero il tuo Mac in tempo reale",
+        "url": "https://www.tuttotech.net/news/2026/12/14/chatgpt-controlla-mac-openai-skydive-azioni-rapide.html"
+      }
+    ],
+    "acquisto": null,
+    "domanda": "L'uso di Skydive, che permette a ChatGPT di controllare il Mac in tempo reale, rappresenta un rischio per la privacy?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "La funzione consente al modello di osservare lo schermo in tempo reale, esponendo potenzialmente dati sensibili visibili in quel momento.",
+        "Il controllo interattivo permette di accedere e modificare file o impostazioni, creando un rischio di manipolazione non voluta dei contenuti privati.",
+        "La natura remota della connessione introduce possibili vulnerabilità nella trasmissione dei dati o nella gestione dei permessi."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "L'attivazione richiede il consenso esplicito dell'utente, che può interrompere la sessione in qualsiasi momento per bloccare l'accesso.",
+        "Le operazioni avvengono in tempo reale senza la memorizzazione permanente di screenshot o dati sensibili sui server.",
+        "La piattaforma adotta misure di sicurezza e crittografia per proteggere i dati trasmessi durante la sessione, nel rispetto delle normative sulla privacy."
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-15T05:57:47+01:00"
+  },
+  {
+    "slug": "the-witcher-iv-batte-il-record-di-wishlist-oltre-un-milione-in-un-gior-20261215",
+    "titolo": "The Witcher IV batte il record di wishlist: oltre un milione in un giorno",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-15",
+    "sommario": "Il nuovo trailer ha spinto The Witcher IV a superare un milione di aggiunte alle liste desideri in 24 ore, conquistando il premio Gioco più atteso ai TGA 2026.",
+    "testo": [
+      "Il trailer presentato ai Game Awards 2026 ha generato un entusiasmo tale da far superare a The Witcher IV un milione di aggiunte alle liste desideri in un solo giorno, secondo IGN Italia. Lo stesso sito segnala che il gioco ha vinto il premio \"Gioco più atteso\" ai TGA 2026, con CD Projekt Red che ha ringraziato i fan per il supporto.",
+      "Il video ha mostrato la giovane Ciri, interpretata da Lady Gaga, affiancata da Travis Fimmel, e ha coinvolto anche la voce inglese di Ciri, Ciara Berkeley, che ha raccontato di aver ricevuto consigli da Doug Cockle, voce di Geralt, durante le riprese del trailer. Questo ha sottolineato l’importanza della nuova protagonista per i fan della saga.",
+      "Il gioco introdurrà due nuove regioni, Cintra e Kovir, dove Ciri potrà incontrare la governatrice Aurelia Vanderhoff (interpretata da Lady Gaga) e il re Tankred Thyssen (interpretato da Matthew Lewis), come riportato da IGN Italia.",
+      "Gli sviluppatori hanno dichiarato, su Everyeye, di aver tratto ispirazione dall’ambizioso open world di GTA 6, promettendo un salto tecnologico paragonabile a quello tra GTA 5 e GTA 6. Questo ha ulteriormente alzato le aspettative dell’industria e dei giocatori.",
+      "Rimane ancora da capire come il passato della saga si intreccerà con l’avventura di Ciri e quale sarà il ruolo preciso di Geralt, che secondo Everyeye sarà il mentore di Ciri ma non è ancora chiaro se apparirà come NPC o personaggio giocabile."
+    ],
+    "fonti": [
+      {
+        "nome": "IGN Italia: The Witcher IV supera un milione di aggiunte alle liste desideri in un solo giorno",
+        "url": "https://it.ign.com/the-witcher-4-2/229789/the-witcher-iv-supera-un-milione-di-aggiunte-alle-liste-desideri-in-un-solo-giorno"
+      },
+      {
+        "nome": "Spaziogames: The Witcher 4: dietro le quinte con Ciri e Geralt",
+        "url": "https://www.spaziogames.it/notizie/the-witcher-4-la-voce-di-ciri-racconta-le-riprese-con-doug-cockle"
+      },
+      {
+        "nome": "IGN Italia: The Witcher IV porterà Ciri a esplorare Cintra e Kovir: CD Projekt svela le due nuove regioni",
+        "url": "https://it.ign.com/the-witcher-4-2/229780/the-witcher-iv-portera-ciri-a-esplorare-cintra-e-kovir-cd-projekt-svela-le-due-nuove-regioni"
+      },
+      {
+        "nome": "Everyeye: Gli sviluppatori di The Witcher 4 ispirati da GTA 6: 'L'asticella si è alzata ancora di più'",
+        "url": "https://www.everyeye.it/notizie/sviluppatori-the-witcher-4-ispirati-gta-6-asticella-alzata-piu-916813.html"
+      },
+      {
+        "nome": "Everyeye: The Witcher 4: Geralt sarà un personaggio giocabile o un NPC? CD Projekt chiarisce",
+        "url": "https://www.everyeye.it/notizie/the-witcher-4-geralt-personaggio-giocabile-npc-cd-projekt-chiarisce-916805.html"
+      }
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "The Witcher IV"
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-15T05:57:47+01:00"
+  },
+  {
     "slug": "the-witcher-4-eredita-il-sistema-di-cyberpunk-cosa-aspettarsi-20261214",
     "titolo": "The Witcher 4 eredita il sistema di Cyberpunk: cosa aspettarsi",
     "sezione": "gaming",
