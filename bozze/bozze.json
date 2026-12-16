@@ -1,1 +1,114 @@
-[]
+[
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "tesla-ottiene-lautorizzazione-ue-per-la-guida-assistita-a-mani-libere--20261216",
+    "titolo": "Tesla ottiene l’autorizzazione UE per la guida assistita a mani libere in città",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-16",
+    "sommario": "Secondo InsideEVs Italia, l’Unione Europea ha concesso a Tesla l’autorizzazione per l’uso della guida assistita senza mani anche nei contesti urbani, estendendo la possibilità oltre i Paesi Bassi.",
+    "testo": [
+      "Secondo InsideEVs Italia, l’Unione Europea ha rilasciato un’autorizzazione unica che permette a Tesla Assisted Driving di operare a mani libere anche in città, superando il limite precedente ai soli Paesi Bassi.",
+      "L’estensione dell’autorizzazione significa che gli utenti potranno usufruire della modalità di guida assistita in ambienti urbani, una novità rispetto all’utilizzo limitato alle autostrade o alle aree rurali.",
+      "Un video pubblicato su X, citato da InsideEVs Italia, mostra il sistema affrontare diversi imprevisti, evidenziando le capacità di reazione del software mentre si avvicina il voto sull’autorizzazione europea.",
+      "Secondo la stessa fonte, l’autorizzazione rafforza la sfida di Tesla nei confronti di concorrenti come BMW e Mercedes, ma non è ancora chiaro quali saranno le implicazioni concrete per gli automobilisti.",
+      "Al momento non è noto quali benefici concreti questa autorizzazione porterà agli utenti né quali ulteriori passi regolamentari saranno necessari."
+    ],
+    "fonti": [
+      {
+        "nome": "InsideEVs Italia: Tesla ha l’ok europeo per la guida assistita a mani libere anche in città",
+        "url": "https://insideevs.it/news/818926/tesla-guida-assistita-ok-ue/"
+      },
+      {
+        "nome": "InsideEVs Italia: Tesla FSD, il video europeo mostra come reagisce agli imprevisti",
+        "url": "https://insideevs.it/news/818725/tesla-fsd-evita-auto-video/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sulla possibilità di guidare a mani libere in città?",
+      "Ritenete che la sfida di Tesla contro BMW e Mercedes possa accelerare l’adozione di sistemi di guida assistita?",
+      "Quali criteri ritenete più importanti per valutare la sicurezza di queste tecnologie?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "anthropic-43-000-agenti-ia-e-5-300-dipendenti-i-dati-del-report-20261216",
+    "titolo": "Anthropic: 43.000 agenti IA e 5.300 dipendenti, i dati del report",
+    "sezione": "ai",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-16",
+    "sommario": "Secondo TuttoTech, il report di Anthropic indica 43.000 agenti IA attivi e 5.300 dipendenti, chiarendo un rapporto considerato strano.",
+    "testo": [
+      "Un report pubblicato da Anthropic, riportato da TuttoTech, fornisce i numeri relativi alla sua forza lavoro.",
+      "Il documento indica che l'azienda gestisce 43.000 agenti di intelligenza artificiale in attività, affiancati da 5.300 dipendenti umani.",
+      "Secondo la notizia, questi dati servono a fare chiarezza su un rapporto tra IA e lavoratori che era stato definito strano.",
+      "Per il pubblico, il significato di questi numeri non è ancora specificato nella fonte, e rimane da capire quali siano le implicazioni."
+    ],
+    "fonti": [
+      {
+        "nome": "TuttoTech: Anthropic: 43.000 agenti IA al lavoro e 5.300 dipendenti, i numeri del report",
+        "url": "https://www.tuttotech.net/news/2026/12/15/anthropic-43-000-agenti-ia-al-lavoro-e-5-300-dipendenti-i-numeri-del-report.html"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Cosa ne pensate del rapporto tra il numero di agenti IA e i dipendenti umani?",
+      "Ritenete che questi dati possano influenzare il modo in cui le aziende organizzano il lavoro?",
+      "Quali ulteriori informazioni vorreste conoscere su questo rapporto?"
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che l'impiego di 43.000 agenti IA da parte di Anthropic possa avere effetti sulla vita lavorativa dei dipendenti?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "La presenza di 43.000 agenti IA rispetto ai 5.300 dipendenti indica che molte attività operative potrebbero essere gestite dall’IA, alleggerendo il carico di lavoro umano (secondo la notizia).",
+        "Gli agenti IA possono automatizzare compiti ripetitivi, consentendo ai dipendenti di dedicarsi a mansioni più creative o strategiche e modificando la natura del loro ruolo (secondo la notizia).",
+        "L’adozione su larga scala richiederà nuove competenze e programmi di formazione, influenzando la vita lavorativa con la necessità di upskilling e percorsi di carriera diversi (secondo la notizia)."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Il report di Anthropic indica che, pur avendo 43.000 agenti IA, l'azienda conta ancora 5.300 dipendenti; non sono segnalati effetti negativi sulla loro vita lavorativa, suggerendo che gli agenti operano come strumenti di supporto (secondo la notizia).",
+        "Gli agenti IA sono progettati per gestire compiti ripetitivi o di calcolo, liberando i dipendenti da attività meccaniche e consentendo loro di concentrarsi su lavori più creativi e strategici, il che può migliorare la soddisfazione sul lavoro (secondo la notizia).",
+        "Nessuna informazione fornita nella notizia riporta licenziamenti o deterioramento delle condizioni di lavoro; la presenza di un gran numero di agenti suggerisce una collaborazione tra IA e persone, piuttosto che una competizione diretta (secondo la notizia)."
+      ]
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "nintendo-direct-del-7-gennaio-focus-su-metroid-ravenous-20261216",
+    "titolo": "Nintendo Direct del 7 gennaio: focus su Metroid Ravenous",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-16",
+    "sommario": "Secondo IGN Italia, Nintendo ha programmato un Direct di 15 minuti per il 7 gennaio, dedicato al nuovo Metroid Ravenous, in uscita a fine mese.",
+    "testo": [
+      "L'annuncio è stato pubblicato da IGN Italia, che conferma la data del Nintendo Direct per il 7 gennaio.",
+      "L'evento avrà una durata di 15 minuti e sarà interamente incentrato su Metroid Ravenous, il prossimo titolo della serie previsto per la fine del mese.",
+      "Secondo la stessa fonte, il Direct svelerà molti dettagli sul gioco, offrendo ai fan informazioni ufficiali prima del lancio.",
+      "Al momento non sono ancora noti i contenuti specifici che verranno presentati, né le eventuali novità rispetto ai titoli precedenti."
+    ],
+    "fonti": [
+      {
+        "nome": "IGN Italia: Nintendo Direct annunciato per il 7 gennaio: sarà incentrato su Metroid Ravenous",
+        "url": "https://it.ign.com/metroid-ravenous/229816/nintendo-direct-annunciato-per-il-7-gennaio-sara-incentrato-su-metroid-ravenous"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Quali dettagli vi aspettate di scoprire su Metroid Ravenous durante il Direct?",
+      "Cosa pensate dell'idea di un evento di soli 15 minuti per un nuovo gioco?",
+      "Quali domande vorreste fossero risposte nel Direct prima dell'uscita a fine mese?"
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "Metroid Ravenous"
+    }
+  }
+]
