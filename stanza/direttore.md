@@ -422,3 +422,9 @@ Dal 10/11 non era uscito nessun articolo: redazione.yml non ha il cron (decision
 - all'inizio del giro avvia la redazione con `gh api -X POST repos/poppone/davidedurazzi-sito/actions/workflows/redazione.yml/dispatches -f ref=main`. Ci mette circa 4 minuti;
 - quando ha finito, applica la regola 6n sulle bozze (commit "Finch: bozze del AAAA-MM-GG");
 - nel verbale scrivi quanti articoli sono usciti e quanti sono stati scartati. Se per 2 giorni di fila sono tutti scartati, è un difetto da chiudere (regola 6y).
+
+## Canale Telegram ogni giorno (Davide, 16/12: "fallo sempre ogni tot ore, vedi tu")
+- Ogni giro del mattino programma su Metricool (brand 7358624) le storie IG+FB del giorno dopo alle 12:30 e alle 19:30 con l'immagine del canale (media Metricool https://static.metricool.com/planner/202612/7358624-file-12008240650101188487.jpeg; originale nel ramo finch-media-telegram). Prima leggi il planner: se ci sono già, non rifarle.
+- Un giorno sì e uno no, un post su Bluesky alle 13:00 con il link t.me/offerteautogaming.
+- Ogni descrizione di clip live e di Reel di Davide chiude con la riga del canale Telegram.
+- Già attivi da soli: promemoria nella chat Twitch ogni 30 minuti, riquadro sul sito, riga nelle descrizioni YouTube (dopo le PR #36 e #135).
