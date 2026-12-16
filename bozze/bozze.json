@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "tesla-ottiene-lautorizzazione-ue-per-la-guida-assistita-a-mani-libere--20261216",
     "titolo": "Tesla ottiene l’autorizzazione UE per la guida assistita a mani libere in città",
@@ -34,7 +34,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "anthropic-43-000-agenti-ia-e-5-300-dipendenti-i-dati-del-report-20261216",
     "titolo": "Anthropic: 43.000 agenti IA e 5.300 dipendenti, i dati del report",
@@ -80,7 +80,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "nintendo-direct-del-7-gennaio-focus-su-metroid-ravenous-20261216",
     "titolo": "Nintendo Direct del 7 gennaio: focus su Metroid Ravenous",
