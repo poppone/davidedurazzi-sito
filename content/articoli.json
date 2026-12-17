@@ -1,5 +1,70 @@
 [
   {
+    "slug": "openai-rinvia-il-lancio-del-suo-smart-speaker-ai-al-2027-20261217",
+    "titolo": "OpenAI rinvia il lancio del suo smart speaker AI al 2027",
+    "sezione": "tecnologia",
+    "rubrica": "",
+    "data": "2026-12-17",
+    "sommario": "Secondo Punto Informatico, OpenAI ha posticipato al secondo trimestre 2027 il debutto del suo primo smart speaker AI, un dispositivo senza schermo.",
+    "testo": [
+      "Secondo Punto Informatico, OpenAI ha annunciato il rinvio del lancio del suo primo smart speaker AI, previsto ora per il secondo trimestre del 2027.",
+      "Il dispositivo, descritto come uno speaker privo di schermo, dovrebbe integrare funzioni di intelligenza artificiale, ma i dettagli specifici non sono ancora stati divulgati.",
+      "Al momento non è chiaro perché questo ritardo sia significativo per gli utenti e quali caratteristiche concrete offrirà; questi aspetti rimangono da capire."
+    ],
+    "fonti": [
+      {
+        "nome": "Punto Informatico: OpenAI rinvia il lancio dello smart speaker AI, arriverà nel 2027",
+        "url": "https://www.punto-informatico.it/openai-rinvia-lancio-smart-speaker-ai-2027/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-17T05:59:41+01:00"
+  },
+  {
+    "slug": "gta-6-online-la-prima-finestra-possibile-e-lestate-2027-20261217",
+    "titolo": "GTA 6 Online: la prima finestra possibile è l’estate 2027?",
+    "sezione": "gaming",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-17",
+    "sommario": "Secondo un report citato da Gamereactor, la modalità online di GTA 6 arriverà almeno tra sei mesi, con l’estate 2027 come prima finestra possibile.",
+    "testo": [
+      "Il 9 dicembre Kotaku ha pubblicato un report, citato da Gamereactor, che raccoglie le dichiarazioni di diverse fonti anonime coinvolte nello sviluppo di GTA 6. Le fonti indicano che Rockstar non sente alcuna fretta nel lanciare la modalità online.",
+      "Il report suggerisce che la modalità online di GTA 6 è ad almeno sei mesi di distanza, con l’estate del 2027 come la finestra più precoce individuata dalle fonti. Questo rappresenta la prima indicazione temporale concreta finora resa pubblica.",
+      "Al momento non ci sono conferme ufficiali da parte di Rockstar né dettagli su contenuti, funzionalità o data di annuncio definitiva. Le informazioni provengono esclusivamente da fonti anonime riportate da Kotaku e riprese da Gamereactor.",
+      "Rimane quindi da capire se la data indicata (estate 2027) sia definitiva o soggetta a variazioni, e quali saranno le caratteristiche della modalità online quando verrà rivelata."
+    ],
+    "fonti": [
+      {
+        "nome": "Gamereactor: GTA 6 Online a quanto riferito a mesi di distanza: Rockstar non sente alcuna fretta",
+        "url": "https://www.gamereactor.it/gta-6-online-a-quanto-riferito-a-mesi-di-distanza-rockstar-non-sente/"
+      }
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "GTA 6"
+    },
+    "domanda": "Pensi che la modalità online di GTA 6, prevista per l’estate 2027, cambierà le tue abitudini di gioco?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Secondo le notizie disponibili, la modalità online di GTA 6 dovrebbe arrivare già nell’estate 2027, il che indica che Rockstar sta dedicando risorse specifiche al multiplayer, promettendo un’esperienza più curata rispetto alle versioni precedenti.",
+        "Essendo la prima volta che una nuova generazione di GTA includerà un servizio online sin dal lancio, i giocatori potranno beneficiare di aggiornamenti continui, eventi stagionali e contenuti aggiuntivi, fattori che incentivano sessioni di gioco più frequenti.",
+        "Kotaku riporta che Rockstar non sembra avere fretta di lanciare la modalità online, suggerendo che il team sta puntando a un prodotto stabile e duraturo, il che potrebbe spingere i fan a dedicare più tempo al gioco."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "La data di lancio è ancora distante: le ultime notizie indicano che la modalità online di GTA 6 non arriverà prima dell’estate 2027, quindi l’impatto sulle mie abitudini di gioco attuali è limitato.",
+        "Secondo le stesse fonti, Rockstar non ha fretta di pubblicare la modalità online, il che lascia aperta la possibilità di ulteriori ritardi o modifiche, rendendo difficile prevedere come influenzerà il mio modo di giocare.",
+        "Anche con il lancio previsto, la mia routine di gioco è già strutturata attorno ad altri titoli e piattaforme; un nuovo servizio online introdotto così lontano nel futuro non è sufficiente a modificare radicalmente le mie abitudini."
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-17T05:59:41+01:00"
+  },
+  {
     "slug": "nintendo-direct-del-7-gennaio-focus-su-metroid-ravenous-20261216",
     "titolo": "Nintendo Direct del 7 gennaio: focus su Metroid Ravenous",
     "sezione": "gaming",
