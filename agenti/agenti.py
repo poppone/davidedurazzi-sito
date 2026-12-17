@@ -104,7 +104,7 @@ def redattore(tema: dict, fonti: list[dict], problemi: list[str] | None = None) 
     
     prompt = f"""Sei il REDATTORE. Scrivi un articolo breve sul tema "{tema['titolo_lavoro']}".
 Struttura: cosa è successo, perché conta per le persone, cosa resta da capire.
-REGOLA PIÙ IMPORTANTE: scrivi SOLO fatti che sono scritti nelle notizie qui sotto. Niente vantaggi, conseguenze, esiti, generi o dettagli tecnici aggiunti da te, anche se ti sembrano ovvi. "Perché conta" e "cosa resta da capire" devono stare in ciò che dicono le fonti: se le fonti non lo dicono, scrivi che non è ancora noto. Meglio un articolo più corto che una frase non verificabile.{correzioni}{una_fonte}
+REGOLA PIÙ IMPORTANTE: scrivi SOLO fatti che sono scritti nelle notizie qui sotto. Niente vantaggi, conseguenze, esiti, generi o dettagli tecnici aggiunti da te, anche se ti sembrano ovvi. "Perché conta" e "cosa resta da capire" devono stare in ciò che dicono le fonti: se le fonti non lo dicono, salta quella parte senza commentarla: mai frasi come "non è stato specificato", "la fonte non fornisce dettagli" o "non è ancora noto". Meglio un articolo più corto che una frase non verificabile.{correzioni}{una_fonte}
 
 Formato:
 {{"titolo":"max 90 caratteri","sommario":"1-2 frasi","testo":["3-5 paragrafi brevi"],"domande_live":["3 domande da porre al pubblico in diretta"],"acquisto":{{"tipo":"gioco|prodotto|nessuno","nome":"..."}}}}
