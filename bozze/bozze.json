@@ -1,7 +1,7 @@
 [
   {
     "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "hyundai-aggiunge-20-000-supercharger-tesla-a-charge-myhyundai-20261217",
     "titolo": "Hyundai aggiunge 20.000 Supercharger Tesla a Charge myHyundai",
     "sezione": "motori",
@@ -35,7 +35,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "gta-6-online-la-prima-finestra-possibile-e-lestate-2027-20261217",
     "titolo": "GTA 6 Online: la prima finestra possibile è l’estate 2027?",
@@ -84,7 +84,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "openai-rinvia-il-lancio-del-suo-smart-speaker-ai-al-2027-20261217",
     "titolo": "OpenAI rinvia il lancio del suo smart speaker AI al 2027",
