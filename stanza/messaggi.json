@@ -2,48 +2,6 @@
   "modalita": "bozze",
   "in_attesa_nel_pannello": 0,
   "giorni": {
-    "2026-11-29": {
-      "ignora": 0,
-      "inviati": 0,
-      "nuovi": 0,
-      "personale": 0,
-      "pratica": 0
-    },
-    "2026-11-30": {
-      "pratica": 0,
-      "ignora": 0,
-      "inviati": 0,
-      "nuovi": 0,
-      "personale": 0
-    },
-    "2026-12-01": {
-      "personale": 0,
-      "pratica": 0,
-      "ignora": 0,
-      "inviati": 0,
-      "nuovi": 0
-    },
-    "2026-12-02": {
-      "pratica": 0,
-      "ignora": 0,
-      "inviati": 0,
-      "nuovi": 0,
-      "personale": 0
-    },
-    "2026-12-03": {
-      "personale": 0,
-      "pratica": 0,
-      "ignora": 0,
-      "inviati": 0,
-      "nuovi": 0
-    },
-    "2026-12-04": {
-      "ignora": 0,
-      "inviati": 0,
-      "nuovi": 0,
-      "personale": 0,
-      "pratica": 0
-    },
     "2026-12-05": {
       "ignora": 0,
       "inviati": 0,
@@ -52,32 +10,32 @@
       "pratica": 0
     },
     "2026-12-06": {
+      "pratica": 0,
+      "ignora": 0,
       "inviati": 0,
       "nuovi": 0,
-      "personale": 0,
-      "pratica": 0,
-      "ignora": 0
+      "personale": 0
     },
     "2026-12-07": {
-      "pratica": 0,
       "ignora": 0,
       "inviati": 0,
       "nuovi": 0,
-      "personale": 0
+      "personale": 0,
+      "pratica": 0
     },
     "2026-12-08": {
-      "pratica": 0,
       "ignora": 0,
       "inviati": 0,
       "nuovi": 0,
-      "personale": 0
+      "personale": 0,
+      "pratica": 0
     },
     "2026-12-09": {
-      "nuovi": 0,
       "personale": 0,
       "pratica": 0,
       "ignora": 0,
-      "inviati": 0
+      "inviati": 0,
+      "nuovi": 0
     },
     "2026-12-10": {
       "personale": 0,
@@ -87,13 +45,55 @@
       "nuovi": 0
     },
     "2026-12-11": {
+      "inviati": 0,
+      "nuovi": 0,
+      "personale": 0,
+      "pratica": 0,
+      "ignora": 0
+    },
+    "2026-12-12": {
+      "inviati": 0,
+      "nuovi": 0,
+      "personale": 0,
+      "pratica": 0,
+      "ignora": 0
+    },
+    "2026-12-13": {
+      "ignora": 0,
+      "inviati": 0,
+      "nuovi": 0,
+      "personale": 0,
+      "pratica": 0
+    },
+    "2026-12-14": {
+      "ignora": 0,
+      "inviati": 0,
+      "nuovi": 0,
+      "personale": 0,
+      "pratica": 0
+    },
+    "2026-12-15": {
+      "ignora": 0,
+      "inviati": 0,
+      "nuovi": 0,
+      "personale": 0,
+      "pratica": 0
+    },
+    "2026-12-16": {
       "nuovi": 0,
       "personale": 0,
       "pratica": 0,
       "ignora": 0,
       "inviati": 0
     },
-    "2026-12-12": {
+    "2026-12-17": {
+      "pratica": 0,
+      "ignora": 0,
+      "inviati": 0,
+      "nuovi": 0,
+      "personale": 0
+    },
+    "2026-12-18": {
       "ignora": 0,
       "inviati": 0,
       "nuovi": 0,
