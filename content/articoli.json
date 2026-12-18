@@ -1,5 +1,91 @@
 [
   {
+    "slug": "path-of-exile-2-1-0-lanciato-in-europa-data-e-orari-di-uscita-20261218",
+    "titolo": "Path of Exile 2 1.0 lanciato in Europa: data e orari di uscita",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-18",
+    "sommario": "Secondo Gamereactor, Path of Exile 2 1.0 lascia l'early access l'11 dicembre 2026 con un lancio simultaneo globale, offrendo all'Europa un avvio venerdì sera.",
+    "testo": [
+      "Path of Exile 2 versione 1.0 abbandona l'early access il 11 dicembre 2026 alle 11 AM PT (20:00 CET), segnando il passaggio a versione completa.",
+      "Il lancio è unico e simultaneo in tutto il mondo: in Europa il gioco sarà disponibile venerdì sera, mentre nella regione Asia‑Pacifico i giocatori dovranno connettersi prima dell’alba di sabato 12 dicembre.",
+      "Gamereactor indica che i giocatori in Giappone, Australia e Nuova Zelanda saranno invitati a collegarsi prima dell’alba di sabato per partecipare al lancio globale."
+    ],
+    "fonti": [
+      {
+        "nome": "Gamereactor: Path of Exile 2 1.0 esce domani sera in Europa, prima dell'alba nella regione Asia-Pacifico",
+        "url": "https://www.gamereactor.it/path-of-exile-2-1-0-esce-domani-sera-in-europa-prima-dell-alba-nella/"
+      }
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "Path of Exile 2"
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-18T05:59:58+01:00"
+  },
+  {
+    "slug": "google-blocca-le-ricerche-gratuite-dopo-la-terza-pagina-serve-l-accoun-20261218",
+    "titolo": "Google blocca le ricerche gratuite: dopo la terza pagina serve l'account",
+    "sezione": "tecnologia",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-18",
+    "sommario": "Google ha introdotto una nuova limitazione: gli utenti non loggati possono visualizzare solo le prime tre pagine di risultati sui browser desktop, dopodiché è richiesto l'accesso.",
+    "testo": [
+      "Secondo Punto Informatico, Google ha iniziato a limitare i risultati di ricerca per gli utenti che non hanno effettuato l'accesso.",
+      "La restrizione si applica ai browser desktop: dopo la terza pagina di risultati è necessario inserire le credenziali di un account Google per continuare la ricerca.",
+      "Questa novità modifica la modalità di consultazione gratuita dei risultati, costringendo gli utenti a loggarsi per accedere a pagine successive."
+    ],
+    "fonti": [
+      {
+        "nome": "Punto Informatico: Perché Google chiede di accedere dopo tre pagine di risultati?",
+        "url": "https://www.punto-informatico.it/perche-google-chiede-accedere-dopo-3-pagine-risultati/"
+      }
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che sia giusto che Google richieda l'accesso dopo la terza pagina di risultati?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Limita l'uso di bot e lo scraping indiscriminato, proteggendo la qualità dei risultati e la sostenibilità dei server di Google",
+        "Richiedere l'accesso consente di offrire risultati più personalizzati e pertinenti, sfruttando le preferenze e la cronologia dell'utente",
+        "Spinge gli utenti a creare un account, garantendo una migliore gestione della sicurezza e l'accesso a funzionalità aggiuntive dei servizi Google"
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Secondo Punto Informatico, la nuova restrizione di Google limita l'accesso ai risultati oltre la terza pagina solo a chi è loggato, riducendo la libertà di consultare liberamente le informazioni disponibili su internet",
+        "Richiedere l'accesso costringe gli utenti a creare o usare un account, aumentando il rischio di raccolta dati personali e di profilazione da parte di Google, con implicazioni sulla privacy",
+        "L'imposizione di un login per visualizzare pagine successive penalizza chi ha bisogno di approfondire ricerche o di consultare contenuti meno popolari, ostacolando la fruibilità e la completezza dei risultati di ricerca"
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-18T05:59:58+01:00"
+  },
+  {
+    "slug": "byd-dolphin-g-dm-i-prove-in-cina-per-la-nuova-utilitaria-plug-in-20261218",
+    "titolo": "BYD Dolphin G DM-i: prove in Cina per la nuova utilitaria plug-in",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-18",
+    "sommario": "Secondo HDmotori, la BYD Dolphin G DM-i, già presente in Europa, continua a subire test in Cina. La testata si chiede se nasconda novità per il mercato europeo.",
+    "testo": [
+      "Secondo HDmotori, la BYD Dolphin G DM-i è la prima utilitaria ibrida della casa cinese ad essere arrivata sul mercato europeo.",
+      "La testata riporta che, nonostante la commercializzazione in Europa, il modello continua a essere sottoposto a prove in Cina.",
+      "HDmotori si interroga su possibili novità nascoste in questa fase di test per la versione destinata al continente."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: BYD Dolphin G DM-i, la piccola plug-in per l’Europa nasconde già qualche novità?",
+        "url": "https://www.hdmotori.it/byd-dolphin-g-test-cina/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-18T05:59:58+01:00"
+  },
+  {
     "slug": "openai-rinvia-il-lancio-del-suo-smart-speaker-ai-al-2027-20261217",
     "titolo": "OpenAI rinvia il lancio del suo smart speaker AI al 2027",
     "sezione": "tecnologia",
