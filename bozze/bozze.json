@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "byd-dolphin-g-dm-i-prove-in-cina-per-la-nuova-utilitaria-plug-in-20261218",
     "titolo": "BYD Dolphin G DM-i: prove in Cina per la nuova utilitaria plug-in",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "google-blocca-le-ricerche-gratuite-dopo-la-terza-pagina-serve-l-accoun-20261218",
     "titolo": "Google blocca le ricerche gratuite: dopo la terza pagina serve l'account",
@@ -73,7 +73,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "path-of-exile-2-1-0-lanciato-in-europa-data-e-orari-di-uscita-20261218",
     "titolo": "Path of Exile 2 1.0 lanciato in Europa: data e orari di uscita",
