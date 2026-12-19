@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "bosch-e-microsoft-portano-l-ia-al-volante-parcheggio-automatico-e-assi-20261219",
     "titolo": "Bosch e Microsoft portano l'IA al volante: parcheggio automatico e assistente vocale",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "chatgpt-ora-vede-e-parla-in-tempo-reale-con-gptlive1-2-20261219",
     "titolo": "ChatGPT ora vede e parla in tempo reale con GPT‑Live‑1.2",
@@ -60,7 +60,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "paradox-interactive-conferma-l-uso-dell-ia-generativa-in-crusader-king-20261219",
     "titolo": "Paradox Interactive conferma l'uso dell'IA generativa in Crusader Kings 3",
