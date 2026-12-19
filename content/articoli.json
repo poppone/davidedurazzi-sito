@@ -1,5 +1,96 @@
 [
   {
+    "slug": "paradox-interactive-conferma-l-uso-dell-ia-generativa-in-crusader-king-20261219",
+    "titolo": "Paradox Interactive conferma l'uso dell'IA generativa in Crusader Kings 3",
+    "sezione": "gaming",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-19",
+    "sommario": "Paradox ha riconosciuto l’impiego di testi generati dall’IA nel suo gioco, dopo le recenti polemiche.",
+    "testo": [
+      "Secondo Everyeye, Paradox Interactive ha confermato di utilizzare testi prodotti da intelligenza artificiale generativa in Crusader Kings 3, rispondendo alle polemiche emerse sull’argomento.",
+      "L’azienda ha precisato che non intende fare marcia indietro sulla decisione, sottolineando la propria strategia e le aspettative nei confronti dei dipendenti riguardo all’uso dell’IA.",
+      "Paradox ha inoltre spiegato le linee guida interne per i collaboratori, indicando come l’IA verrà integrata nei processi di sviluppo del gioco.",
+      "Circa un mese fa, Paradox aveva lanciato l’espansione Silk and Silver per Crusader Kings 3, poco prima che la questione dell’IA diventasse oggetto di discussione."
+    ],
+    "fonti": [
+      {
+        "nome": "Everyeye: Crusader Kings 3, testi generati dall'IA: Paradox conferma e non farà marcia indietro",
+        "url": "https://www.everyeye.it/notizie/crusader-kings-3-testi-generatiia-paradox-conferma-non-marcia-indietro-917564.html"
+      }
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "Crusader Kings 3"
+    },
+    "domanda": "L'uso dell'IA generativa in Crusader Kings 3 può avere un impatto significativo sulla vita dei dipendenti di Paradox?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Secondo Everyeye, Paradox ha confermato di utilizzare testi generati dall'IA per Crusader Kings 3 e ha dichiarato di non tornare indietro, indicando un'intenzione di integrare l'IA nella produzione.",
+        "L'uso dell'IA permette di creare rapidamente bozze di dialoghi, descrizioni ed eventi, consentendo ai team di dedicare più tempo alla revisione e alla parte creativa.",
+        "Paradox ha affermato che l'adozione dell'IA è finalizzata a migliorare l'efficienza del lavoro, il che potrebbe ridurre il carico di lavoro manuale per i dipendenti."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Secondo Everyeye, Paradox ha precisato che l'IA generativa è intesa come supporto operativo e non come sostituzione del personale, limitando l'impatto sulla vita dei dipendenti.",
+        "L'articolo indica che l'IA è impiegata principalmente per la generazione di testi, senza influire sulle attività di programmazione o sulle decisioni di design, mantenendo invariato il lavoro quotidiano dei collaboratori.",
+        "Il lancio dell'espansione \"Silk and Silver\" è avvenuto senza ritardi segnalati, dimostrando che l'introduzione dell'IA non ha causato interruzioni né stress significativi per il team."
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-19T06:04:15+01:00"
+  },
+  {
+    "slug": "chatgpt-ora-vede-e-parla-in-tempo-reale-con-gptlive1-2-20261219",
+    "titolo": "ChatGPT ora vede e parla in tempo reale con GPT‑Live‑1.2",
+    "sezione": "ai",
+    "rubrica": "",
+    "data": "2026-12-19",
+    "sommario": "OpenAI ha lanciato GPT‑Live‑1.2, che consente a ChatGPT di elaborare voce e video simultaneamente e aggiunge 15 nuove voci.",
+    "testo": [
+      "OpenAI ha introdotto la versione GPT‑Live‑1.2, che permette a ChatGPT di interagire in tempo reale con contenuti video e audio.",
+      "La nuova modalità consente al modello di capire sia il video che lo schermo del telefono quando si utilizza la funzione vocale, ampliando le possibilità di interazione.",
+      "GPT‑Live‑1.2 porta anche 15 nuove voci, ampliando la gamma di output vocali disponibili per gli utenti."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: ChatGPT ora vede e parla in tempo reale: arriva GPT-Live-1.2",
+        "url": "https://www.hdblog.it/tecnologia/articoli/n680730/chatgpt-gpt-live-1-2-modalita-vocale-video-tempo-reale/"
+      },
+      {
+        "nome": "Punto Informatico: ChatGPT con videochat live: come funziona GPT-Live-1.2",
+        "url": "https://www.punto-informatico.it/chatgpt-videochat-live-come-funziona-gpt-live-1-2/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-19T06:04:15+01:00"
+  },
+  {
+    "slug": "bosch-e-microsoft-portano-l-ia-al-volante-parcheggio-automatico-e-assi-20261219",
+    "titolo": "Bosch e Microsoft portano l'IA al volante: parcheggio automatico e assistente vocale",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-19",
+    "sommario": "Bosch e Microsoft hanno integrato un'intelligenza artificiale nelle auto, consentendo di avviare il parcheggio con un comando vocale e di gestire email e calendario tramite l'assistente.",
+    "testo": [
+      "Secondo Motor1 Italia, Bosch e Microsoft hanno collaborato per inserire un'intelligenza artificiale nei veicoli, con l'obiettivo di semplificare le operazioni al volante.",
+      "Con un semplice comando vocale, l'auto avvia autonomamente la manovra di parcheggio, eliminando la necessità di interventi manuali.",
+      "L'assistente integrato, oltre al parcheggio, è in grado di gestire email e calendario, offrendo funzionalità tipiche di un assistente digitale direttamente dall'abitacolo."
+    ],
+    "fonti": [
+      {
+        "nome": "Motor1 Italia: L’auto ti capisce e parcheggia da sola: Bosch e Microsoft portano l’IA al volante",
+        "url": "https://it.motor1.com/news/819367/bosch-ally-cockpit-microsoft-ia/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-19T06:04:15+01:00"
+  },
+  {
     "slug": "path-of-exile-2-1-0-lanciato-in-europa-data-e-orari-di-uscita-20261218",
     "titolo": "Path of Exile 2 1.0 lanciato in Europa: data e orari di uscita",
     "sezione": "gaming",
