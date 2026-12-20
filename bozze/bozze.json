@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "audi-prepara-un-nuovo-suv-elettrico-per-gli-usa-su-base-scout-20261220",
     "titolo": "Audi prepara un nuovo SUV elettrico per gli USA su base Scout",
@@ -32,7 +32,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "sony-frena-su-playstation-6-la-generazione-attuale-va-ancora-bene-20261220",
     "titolo": "Sony frena su PlayStation 6: la generazione attuale va ancora bene",
@@ -60,7 +60,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "ea-si-fonde-con-savvy-games-group-nasce-savvy-entertainment-20261220",
     "titolo": "EA si fonde con Savvy Games Group: nasce Savvy Entertainment",
