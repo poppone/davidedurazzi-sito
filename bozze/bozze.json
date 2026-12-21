@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "audi-brevettata-poggiatesta-che-leggono-le-onde-cerebrali-20261221",
     "titolo": "Audi brevettata poggiatesta che leggono le onde cerebrali",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "gemini-helium-il-nuovo-modello-ai-di-google-per-attivita-agentiche-20261221",
     "titolo": "Gemini Helium: il nuovo modello AI di Google per attività agentiche",
@@ -77,7 +77,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "gta-6-una-mappa-segreta-di-liberty-city-scoperta-in-un-minigioco-20261221",
     "titolo": "GTA 6: una mappa segreta di Liberty City scoperta in un minigioco",
