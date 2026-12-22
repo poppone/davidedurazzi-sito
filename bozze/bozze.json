@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "polestar-4-32-comandi-vocali-gemini-per-gestire-adas-e-ricarica-20261222",
     "titolo": "Polestar 4: 32 comandi vocali Gemini per gestire ADAS e ricarica",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "ea-scompare-nasce-savvy-entertainment-con-il-fondo-saudita-20261222",
     "titolo": "EA scompare: nasce Savvy Entertainment con il fondo saudita",
@@ -74,7 +74,7 @@
   },
   {
     "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "epic-games-vieta-l-uso-dei-suoi-giochi-per-addestrare-l-ai-20261222",
     "titolo": "Epic Games vieta l'uso dei suoi giochi per addestrare l'AI",
     "sezione": "tecnologia",
