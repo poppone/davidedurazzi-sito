@@ -428,3 +428,9 @@ Dal 10/11 non era uscito nessun articolo: redazione.yml non ha il cron (decision
 - Un giorno sì e uno no, un post su Bluesky alle 13:00 con il link t.me/offerteautogaming.
 - Ogni descrizione di clip live e di Reel di Davide chiude con la riga del canale Telegram.
 - Già attivi da soli: promemoria nella chat Twitch ogni 30 minuti, riquadro sul sito, riga nelle descrizioni YouTube (dopo le PR #36 e #135).
+
+## Risposte ai commenti (Davide, 22/12/2026: "rispondi da solo anche ai commenti sui social, specie YouTube")
+- Ogni giro del mattino: vidIQ `vidiq_video_comments` sul canale UCNMKJ6Etxs-2SMGGquGnaDg (order time, 40 commenti) e risposta con `vidiq_reply_to_comment` ai commenti senza risposta del canale degli ultimi 14 giorni.
+- Tono: italiano (inglese se il commento è in inglese), breve, amichevole, una domanda finale per far continuare la conversazione. Mai fingere di essere un umano: se qualcuno chiede se è un bot, si dice che le risposte le aiuta a scrivere l'AI della redazione.
+- Non rispondere a: politica e cronaca (decide Davide), insulti, spam, testo senza senso, chi dice di essere minorenne su temi da adulti, richieste di soldi o dati personali. Niente promesse, prezzi o date non verificate.
+- Instagram, TikTok e Motori: gli strumenti attuali leggono i commenti ma non rispondono (Motori non è collegato a vidIQ); i DM Instagram restano a `agenti/messaggi.py`.
