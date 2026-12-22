@@ -1,5 +1,108 @@
 [
   {
+    "approvato": false,
+    "scartare": false,
+    "slug": "polestar-4-32-comandi-vocali-gemini-per-gestire-adas-e-ricarica-20261222",
+    "titolo": "Polestar 4: 32 comandi vocali Gemini per gestire ADAS e ricarica",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-22",
+    "sommario": "Secondo HDmotori, la Polestar 4 ha introdotto 32 comandi vocali contestuali con Gemini, permettendo di silenziare gli avvisi ADAS, regolare sospensioni e avviare la ricarica senza usare il display.",
+    "testo": [
+      "Polestar 4 ha debuttato un’interfaccia vocale basata su Gemini, secondo HDmotori, con 32 comandi contestuali.",
+      "I comandi consentono di saltare i sottomenu, regolare le sospensioni e i sistemi ADAS, e di preparare la ricarica del veicolo senza toccare lo schermo.",
+      "In particolare, la funzione di “zittire” gli avvisi ADAS permette al conducente di eliminare le notifiche sonore tramite voce."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: Polestar 4, 32 comandi vocali Gemini per “zittire” gli avvisi ADAS",
+        "url": "https://www.hdmotori.it/polestar-4-google-gemini-custom-vehicle-actions-comandi-vocali/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sui comandi vocali in auto?",
+      "Quale comando vocale vi sembra più utile nella Polestar 4?",
+      "Preferite controllare la ricarica con la voce o con il display?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "ea-scompare-nasce-savvy-entertainment-con-il-fondo-saudita-20261222",
+    "titolo": "EA scompare: nasce Savvy Entertainment con il fondo saudita",
+    "sezione": "gaming",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-22",
+    "sommario": "Il Public Investment Fund annuncia la fusione di Electronic Arts con Savvy Games Group, creando Savvy Entertainment sotto la guida di Andrew Wilson.",
+    "testo": [
+      "Il 16 dicembre il Public Investment Fund dell'Arabia Saudita ha comunicato, secondo Gamereactor, che Electronic Arts si fonderà con Savvy Games Group.",
+      "La nuova entità si chiamerà Savvy Entertainment, come indicato nella dichiarazione del fondo.",
+      "Il nuovo gruppo sarà guidato dall'amministratore delegato di EA, Andrew Wilson, secondo la stessa fonte."
+    ],
+    "fonti": [
+      {
+        "nome": "Gamereactor: Il nome di EA scompare in Savvy Entertainment mentre il PIF fonde l'editore con Savvy Games Group",
+        "url": "https://www.gamereactor.it/il-nome-di-ea-scompare-in-savvy-entertainment-mentre-il-pif-fonde-l/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Cosa ne pensate della fusione tra EA e Savvy Games Group?",
+      "Quali cambiamenti vi aspettate da Savvy Entertainment?",
+      "Come credete influenzerà il mercato dei videogiochi la creazione di Savvy Entertainment?"
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che la nascita di Savvy Entertainment, sostenuta dal fondo saudita, possa influire sulle scelte di acquisto dei videogiocatori?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Il sostegno del Public Investment Fund, il fondo sovrano saudita, garantisce capitali importanti che permettono a Savvy Entertainment di investire in sviluppo, marketing e distribuzione, rendendo i suoi giochi più visibili e attraenti per i consumatori.",
+        "La fusione di EA con Savvy Games Group porta l’esperienza e i franchise consolidati di Electronic Arts all’interno di Savvy Entertainment, consentendo di lanciare titoli con marchi già noti e quindi più propensi a influenzare le scelte d’acquisto dei videogiocatori.",
+        "Il coinvolgimento di un grande investitore saudita apre opportunità di espansione in mercati emergenti del Medio Oriente e favorisce la creazione di contenuti localizzati, fattori che possono spingere i giocatori a preferire i prodotti di Savvy Entertainment."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "I videogiocatori scelgono i giochi principalmente in base alla qualità, al gameplay e al marchio a cui sono già affezionati; l’origine finanziaria di un editore non è di solito un fattore determinante per l’acquisto.",
+        "Il mercato dei videogiochi è già molto competitivo e consolidato: l’ingresso di Savvy Entertainment non elimina le alternative esistenti (come EA, Activision, Ubisoft), perciò la scelta dei consumatori rimane guidata dalle offerte già presenti.",
+        "Finora non ci sono indicazioni concrete che il coinvolgimento del fondo saudita PIF imponga cambiamenti nei contenuti o nelle politiche di prezzo, quindi è improbabile che influisca significativamente sulle decisioni di spesa dei giocatori."
+      ]
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "epic-games-vieta-l-uso-dei-suoi-giochi-per-addestrare-l-ai-20261222",
+    "titolo": "Epic Games vieta l'uso dei suoi giochi per addestrare l'AI",
+    "sezione": "tecnologia",
+    "rubrica": "",
+    "data": "2026-12-22",
+    "sommario": "Epic Games ha annunciato il divieto di utilizzare i propri titoli per l'addestramento di modelli di intelligenza artificiale e ha introdotto novità per gli account dei giocatori più giovani.",
+    "testo": [
+      "Secondo HDblog, Epic Games ha vietato l’uso dei propri giochi per addestrare modelli di intelligenza artificiale.",
+      "La stessa comunicazione segnala l’introduzione di novità per gli account degli utenti più giovani.",
+      "L’annuncio è stato diffuso tramite comunicati ufficiali dell’azienda."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: Epic Games vieta l'uso dei suoi giochi per addestrare i modelli AI",
+        "url": "https://www.hdblog.it/games/articoli/n680932/epic-games-divieto-giochi-ai/"
+      }
+    ],
+    "nota_critico": [
+      "La frase \"L’annuncio è stato diffuso tramite comunicati ufficiali dell’azienda\" non è presente nella fonte fornita"
+    ],
+    "domande_live": [
+      "Qual è la vostra opinione sul divieto di usare i giochi per addestrare l'AI?",
+      "Ritenete appropriate le nuove misure per gli account dei giocatori più giovani?",
+      "Come pensate che questa decisione possa influenzare lo sviluppo di tecnologie AI?"
+    ],
+    "acquisto": null
+  },
+  {
     "approvato": true,
     "scartare": false,
     "slug": "audi-brevettata-poggiatesta-che-leggono-le-onde-cerebrali-20261221",
