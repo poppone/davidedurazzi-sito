@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "porsche-boxster-elettrica-debutto-a-febbraio-2027-e-addio-al-6-cilindr-20261223",
     "titolo": "Porsche Boxster elettrica: debutto a febbraio 2027 e addio al 6 cilindri",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "ai-al-posto-dello-studente-l-esperimento-che-sfida-la-valutazione-univ-20261223",
     "titolo": "AI al posto dello studente: l'esperimento che sfida la valutazione universitaria",
@@ -73,7 +73,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "ken-levine-la-console-attuale-faticava-a-essere-next-gen-salvo-gta-vi-20261223",
     "titolo": "Ken Levine: la console attuale faticava a essere next-gen, salvo GTA VI",
