@@ -1,5 +1,91 @@
 [
   {
+    "slug": "ken-levine-la-console-attuale-faticava-a-essere-next-gen-salvo-gta-vi-20261223",
+    "titolo": "Ken Levine: la console attuale faticava a essere next-gen, salvo GTA VI",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-23",
+    "sommario": "Secondo IGN Italia, Ken Levine ritiene che la generazione di console corrente abbia avuto difficoltà a proporre giochi davvero next-gen, con l'eccezione di GTA VI.",
+    "testo": [
+      "Ken Levine, noto per BioShock e Judas, ha espresso un parere critico sulla generazione di videogiochi attuale. Secondo quanto riportato da IGN Italia, lo sviluppatore afferma che questa console ha faticato a dar vita a titoli che sembrassero davvero next-gen.",
+      "L'unica eccezione citata da Levine per rompere questa tendenza è GTA VI. Il titolo ha dato una scossa all'industria, distinguendosi dagli altri prodotti della generazione in corso.",
+      "Le dichiarazioni arrivano direttamente dall'autore di Judas, che analizza il panorama attuale del mercato videoludico sottolineando la difficoltà generale nel raggiungere standard visivi e tecnici elevati."
+    ],
+    "fonti": [
+      {
+        "nome": "IGN Italia: La generazione di videogiochi corrente \"ha faticato a sembrare davvero next-gen\", afferma Ken Levine",
+        "url": "https://it.ign.com/judas/229941/la-generazione-di-videogiochi-corrente-ha-faticato-a-sembrare-davvero-next-gen-afferma-ken-levine"
+      }
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "GTA VI"
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-23T06:04:00+01:00"
+  },
+  {
+    "slug": "ai-al-posto-dello-studente-l-esperimento-che-sfida-la-valutazione-univ-20261223",
+    "titolo": "AI al posto dello studente: l'esperimento che sfida la valutazione universitaria",
+    "sezione": "ai",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-23",
+    "sommario": "Un agente AI ha sostenuto gli esami al posto di uno studente, ottenendo una laurea. L'esperimento, descritto da Il Sole 24 Ore, mette in dubbio la solidità dei sistemi di valutazione accademica.",
+    "testo": [
+      "Secondo Il Sole 24 Ore, l’ingegnere informatico Riley Walz ha realizzato un esperimento in cui un agente intelligente ha sostenuto gli esami universitari al posto dello studente, conquistando un titolo accademico.",
+      "L'esperimento, raccontato sul New York Times, solleva preoccupazioni perché mette in discussione l'affidabilità dei metodi di valutazione adottati dalle università.",
+      "Secondo la stessa testata, la vicenda apre un problema sia per le istituzioni accademiche sia per le imprese che si affidano ai titoli universitari per valutare le competenze."
+    ],
+    "fonti": [
+      {
+        "nome": "Il Sole 24 Ore: L’Ai sostiene gli esami al posto dello studente: così un agente intelligente conquista un titolo universitario",
+        "url": "https://www.ilsole24ore.com/art/l-ai-sostiene-esami-posto-studente-cosi-agente-intelligente-conquista-titolo-universitario-AJKOTDuC"
+      }
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che l'uso dell'AI per sostenere gli esami al posto degli studenti possa compromettere l'affidabilità delle valutazioni accademiche?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Secondo Il Sole 24 Ore, l’esperimento dell’ingegnere Riley Walz dimostra che un agente AI è riuscito a conseguire un titolo universitario senza un reale percorso di apprendimento, evidenziando una vulnerabilità dei sistemi di valutazione accademica.",
+        "L’utilizzo di AI per sostenere gli esami maschera la reale preparazione dello studente: le prove non misurano più le competenze effettive, ma la capacità dell’algoritmo di rispondere, rendendo i risultati poco affidabili per le istituzioni educative.",
+        "Come sottolineato nella stessa fonte, il fenomeno crea un problema per le università e le imprese, che non possono più basare le loro decisioni di assunzione o ammissione su titoli potenzialmente ottenuti con l’aiuto di intelligenze artificiali, minando la credibilità delle certificazioni accademiche."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Alcuni esperti sostengono che l'AI possa applicare criteri di valutazione uniformi, riducendo le variazioni soggettive tipiche dei voti tradizionali.",
+        "Secondo loro, la tracciabilità dei processi decisionali dell'algoritmo consentirebbe di verificare passo passo le risposte, garantendo trasparenza e possibilità di revisione.",
+        "Inoltre, l'uso controllato dell'AI potrebbe fungere da supporto per gli esami, ad esempio simulando scenari complessi o fornendo feedback immediato, senza sostituire il pensiero critico dello studente, preservando così l'integrità della valutazione."
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-23T06:04:00+01:00"
+  },
+  {
+    "slug": "porsche-boxster-elettrica-debutto-a-febbraio-2027-e-addio-al-6-cilindr-20261223",
+    "titolo": "Porsche Boxster elettrica: debutto a febbraio 2027 e addio al 6 cilindri",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-23",
+    "sommario": "Secondo HDmotori, la nuova Boxster elettrica arriverà a febbraio 2027, segnando la fine dei motori a 6 cilindri.",
+    "testo": [
+      "La casa tedesca ha confermato che la versione elettrica della Boxster farà il suo debutto a febbraio 2027, secondo HDmotori.",
+      "Il modello sarà dotato di una batteria E‑Core da 800 V posizionata dietro i sedili, avrà una distribuzione peso 40:60, trazione posteriore e cambio E‑Shift.",
+      "Con questo lancio Porsche chiude definitivamente la storia dei motori a 6 cilindri nella linea Boxster, come riportato da HDmotori."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: Porsche Boxster elettrica: il debutto ha una data ed è addio definitivo al 6 cilindri",
+        "url": "https://www.hdmotori.it/nuova-porsche-boxster-elettrica-800v-debutto/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-23T06:04:00+01:00"
+  },
+  {
     "slug": "gta-6-una-mappa-segreta-di-liberty-city-scoperta-in-un-minigioco-20261221",
     "titolo": "GTA 6: una mappa segreta di Liberty City scoperta in un minigioco",
     "sezione": "gaming",
