@@ -1,5 +1,88 @@
 [
   {
+    "slug": "spacex-completa-il-primo-doppio-recupero-della-starship-20261224",
+    "titolo": "SpaceX completa il primo doppio recupero della Starship",
+    "sezione": "tecnologia",
+    "rubrica": "",
+    "data": "2026-12-24",
+    "sommario": "La navicella Starship è atterrata in sicurezza sulla torre di lancio al termine del suo sedicesimo volo, segnando il primo recupero completo.",
+    "testo": [
+      "Secondo Il Sole 24 Ore, SpaceX ha realizzato il primo doppio recupero della navicella Starship.",
+      "La capsula è atterrata in sicurezza presso la torre di lancio dopo il suo sedicesimo volo.",
+      "L’evento è stato descritto come il primo recupero completo della Starship."
+    ],
+    "fonti": [
+      {
+        "nome": "Il Sole 24 Ore: L’impresa di SpaceX: riuscito il primo doppio recupero",
+        "url": "https://www.ilsole24ore.com/art/l-impresa-spacex-riuscito-primo-doppio-recupero-AJOwqnuC"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-24T05:56:42+01:00"
+  },
+  {
+    "slug": "konami-chiude-lo-store-online-giapponese-dopo-violazione-di-2-24-milio-20261224",
+    "titolo": "Konami chiude lo store online giapponese dopo violazione di 2,24 milioni di account",
+    "sezione": "gaming",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-24",
+    "sommario": "Konami ha sospeso il negozio digitale Konami Style in Giappone a seguito di una violazione che potrebbe aver esposto i dati personali di oltre 2 milioni di utenti.",
+    "testo": [
+      "Secondo Gamereactor, Konami ha messo offline il suo store online Konami Style in Giappone dopo aver rilevato una violazione della sicurezza.",
+      "La violazione avrebbe potuto esporre dati personali collegati a circa 2,24 milioni di account, mettendo a rischio le informazioni degli utenti.",
+      "L'azienda ha comunicato in un avviso ufficiale che il servizio di acquisti ha subito un accesso non autorizzato."
+    ],
+    "fonti": [
+      {
+        "nome": "Gamereactor: Konami porta offline lo store online giapponese dopo una violazione che potrebbe aver esposto 2,24 milioni di account",
+        "url": "https://www.gamereactor.it/konami-porta-offline-lo-store-online-giapponese-dopo-una-violazione-che/"
+      }
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che la chiusura dello store online giapponese di Konami sia necessaria per proteggere i dati personali degli utenti?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Secondo le notizie disponibili, la violazione ha potenzialmente coinvolto più di 2 milioni di account; chiudere il negozio elimina il canale di accesso per ulteriori intrusioni non autorizzate.",
+        "La sospensione consente a Konami di analizzare l’attacco, correggere le vulnerabilità e rafforzare le difese prima di una eventuale riapertura, riducendo il rischio di nuove esposizioni di dati.",
+        "Interrompere il servizio dimostra un impegno concreto nella protezione della privacy, aiuta a ricostruire la fiducia degli utenti e a rispettare le normative vigenti in materia di sicurezza dei dati."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Il danno è già stato compiuto: la violazione ha già esposto i dati di circa 2,24 milioni di account, perciò chiudere lo store non elimina le informazioni già trapelate; è più efficace concentrare gli sforzi sul contenimento, ad esempio reimpostando le credenziali e monitorando gli accessi sospetti.",
+        "Una sospensione totale penalizza gli utenti legittimi e interrompe le transazioni commerciali; una risposta mirata – come l’applicazione di patch di sicurezza, il rafforzamento dei controlli di accesso e l’adozione di crittografia più robusta – consentirebbe di ripristinare la piattaforma senza interrompere le vendite.",
+        "È possibile isolare il segmento compromesso del negozio digitale e mantenere operative le altre funzioni del sito; una segmentazione adeguata e misure di difesa in profondità permettono di proteggere i dati senza chiudere completamente lo store online."
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-24T05:56:42+01:00"
+  },
+  {
+    "slug": "tesla-model-3-e-model-y-diventano-power-bank-con-v2l-in-europa-20261224",
+    "titolo": "Tesla Model 3 e Model Y diventano power bank con V2L in Europa",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-24",
+    "sommario": "La funzione V2L arriva sulle Tesla, trasformando le Model 3 e Model Y in prese domestiche grazie a un semplice adattatore.",
+    "testo": [
+      "Secondo InsideEVs Italia, Tesla ha introdotto in Europa la funzione V2L (Vehicle‑to‑Load) per le sue auto elettriche.",
+      "La novità riguarda le versioni Model 3 e Model Y, che ora possono fungere da power bank.",
+      "Per attivare la presa domestica è sufficiente collegare un adattatore alla presa di ricarica dell’auto."
+    ],
+    "fonti": [
+      {
+        "nome": "InsideEVs Italia: Tesla Model 3 e Model Y diventano power bank: arriva il V2L in Europa",
+        "url": "https://insideevs.it/news/819864/tesla-model-3-model-y-veicolo-a-caricare-europa/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-24T05:56:42+01:00"
+  },
+  {
     "slug": "ken-levine-la-console-attuale-faticava-a-essere-next-gen-salvo-gta-vi-20261223",
     "titolo": "Ken Levine: la console attuale faticava a essere next-gen, salvo GTA VI",
     "sezione": "gaming",
