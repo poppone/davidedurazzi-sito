@@ -514,6 +514,8 @@ def main():
     voci.append(f"  <url><loc>{SITO}/siti</loc></url>")
     voci.append(f"  <url><loc>{SITO}/clip</loc></url>")
     voci.append(f"  <url><loc>{SITO}/squadre</loc></url>")
+    voci.append(f"  <url><loc>{SITO}/ricordati</loc></url>")
+    voci.append(f"  <url><loc>{SITO}/il-sistema</loc></url>")
     voci.append(f"  <url><loc>{SITO}/privacy</loc></url>")
     (RADICE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

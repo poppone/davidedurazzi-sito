@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/design/kit.css">
+<link rel="icon" type="image/png" href="/assets/logo-64.png">
+<link rel="apple-touch-icon" href="/assets/logo-192.png">
+<title>Il Sistema: videogioco gratis di satira politica italiana — Davide Durazzi</title>
+<meta name="description" content="Il Sistema è un videogioco gratis di satira politica italiana: dal Municipio al Quirinale tra comizi, talk show e colpi bassi. Si gioca nel browser, su Windows e Linux.">
+<link rel="canonical" href="https://www.davidedurazzi.it/il-sistema">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Davide Durazzi">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://www.davidedurazzi.it/il-sistema">
+<meta property="og:title" content="Il Sistema: da sconosciuto a Presidente della Repubblica">
+<meta property="og:description" content="Il Sistema è un videogioco gratis di satira politica italiana: dal Municipio al Quirinale tra comizi, talk show e colpi bassi. Si gioca nel browser, su Windows e Linux.">
+<meta property="og:image" content="https://www.davidedurazzi.it/assets/logo-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.davidedurazzi.it/assets/logo-512.png">
+<meta name="twitter:title" content="Il Sistema: da sconosciuto a Presidente della Repubblica">
+<meta name="twitter:description" content="Il Sistema è un videogioco gratis di satira politica italiana: dal Municipio al Quirinale tra comizi, talk show e colpi bassi. Si gioca nel browser, su Windows e Linux.">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "VideoGame",
+   "@id": "https://www.davidedurazzi.it/il-sistema#gioco",
+   "name": "Il Sistema",
+   "description": "Videogioco di satira politica italiana: dal Municipio al Quirinale tra alleanze, comizi e colpi bassi.",
+   "url": "https://www.davidedurazzi.it/il-sistema",
+   "inLanguage": [
+    "it",
+    "en"
+   ],
+   "genre": [
+    "Satira",
+    "Simulazione",
+    "Strategia"
+   ],
+   "gamePlatform": [
+    "Web browser",
+    "Windows",
+    "Linux"
+   ],
+   "operatingSystem": "Windows, Linux, browser",
+   "applicationCategory": "Game",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "url": "https://durazzidev.itch.io/il-sistema"
+   },
+   "author": {
+    "@type": "Person",
+    "@id": "https://www.davidedurazzi.it/#davide",
+    "name": "Davide Durazzi",
+    "url": "https://www.davidedurazzi.it/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.davidedurazzi.it/il-sistema#domande",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Il Sistema è gratis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, si gioca gratis su itch.io."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Su cosa si gioca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Direttamente nel browser, oppure scaricandolo per Windows e Linux dalla pagina itch.io."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Di cosa parla?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "È una satira della politica italiana: parti dal Municipio e provi a scalare fino al Quirinale, tra comizi, talk show, giornali e colpi bassi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Chi l'ha fatto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "L'ho fatto io, Davide Durazzi, con Godot. Lo porto anche in diretta su Twitch."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+.st-faq{display:grid;gap:.6rem;max-width:70ch}
+.st-faq details{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:0 1.1rem}
+.st-faq summary{cursor:pointer;padding:1rem 0;font:700 1.05rem/1.3 var(--sans);list-style-position:inside}
+.st-faq details[open] summary{color:var(--tesi)}
+.st-faq p{margin:0 0 1rem;font:400 1.05rem/1.6 var(--serif);color:var(--muted)}
+.st-chi{margin:1.2rem 0 0;max-width:70ch;font:400 1.05rem/1.6 var(--serif);color:var(--muted)}
+.pg-punti{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.pg-punti li{padding:1.1rem 1.2rem;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.pg-punti strong{display:block;font:800 1.05rem/1.25 var(--sans);margin-bottom:.3rem}
+.pg-punti span{color:var(--muted);font-size:.96rem}
+.pg-schermate{display:flex;gap:.9rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem}
+.pg-schermate img{flex:0 0 auto;width:min(62vw,240px);height:auto;aspect-ratio:9/16;border-radius:18px;border:1px solid var(--line);scroll-snap-align:start;background:var(--paper)}
+.pg-scala{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 0}
+.pg-scala span{padding:.45rem .8rem;border-radius:999px;border:1px solid var(--line);font:700 .9rem/1 var(--sans);background:var(--paper)}
+.pg-scala span:last-child{border-color:rgba(232,90,22,.7);color:var(--anti)}
+</style>
+</head>
+<body data-page="il-sistema">
+<header class="top"><div class="wrap">
+  <a class="logo" href="/"><img src="/assets/logo-64.png" alt="" width="34" height="34">Davide Durazzi</a>
+  <nav aria-label="Sezioni">
+    <a href="/#diretta">Diretta</a><a href="/#contraddittorio">Il Contraddittorio</a><a href="/#articoli">Articoli</a><a href="/#video">Video</a><a href="/consigli">Consigli</a><a href="/piazza">Piazza Aperta</a><a href="/squadre">Cerca squadra</a><a href="/siti">Siti per attività</a><a href="/media-kit">Media kit</a><a href="/ufficio">L'ufficio</a>
+  </nav>
+</div></header>
+<script src="/menu.js"></script>
+
+<main class="wrap mk">
+  <section class="mk-apertura">
+    <p class="mk-tag">Videogioco gratis · browser, Windows e Linux</p>
+    <h1>Il Sistema: da sconosciuto a Presidente della Repubblica</h1>
+    <p class="mk-lead">Una satira della politica italiana in forma di videogioco. Parti dal Municipio e provi a scalare fino al Quirinale: alleanze, compromessi, comizi e colpi bassi. Ogni scelta ha un prezzo.</p>
+    <div class="pg-scala" aria-label="Le tappe"><span>Municipio</span><span>Provincia</span><span>Regione</span><span>Parlamento</span><span>Quirinale</span></div>
+    <div class="acts" style="margin-top:1.4rem"><a class="btn pieno" href="https://durazzidev.itch.io/il-sistema" target="_blank" rel="noopener">Gioca gratis su itch.io</a></div>
+  </section>
+
+  <section class="blocco" id="cosa">
+    <div class="testa"><h2>Cosa ti aspetta</h2></div>
+    <ul class="pg-punti">
+      <li><strong>Il tuo ufficio</strong><span>Il punto di partenza di ogni mossa della tua carriera.</span></li>
+      <li><strong>Giornali e talk show</strong><span>Quello che fai finisce sui giornali e in televisione.</span></li>
+      <li><strong>Comizi e mappa</strong><span>Sulla mappa scegli dove andare a cercare consensi.</span></li>
+      <li><strong>Pallottoliere e minigiochi</strong><span>Voti da contare e prove da superare per salire alla tappa dopo.</span></li>
+    </ul>
+    <div class="acts" style="margin-top:1.2rem"><a class="btn pieno" href="https://durazzidev.itch.io/il-sistema" target="_blank" rel="noopener">Gioca ora</a><a class="btn" href="/#diretta">Guardalo in diretta</a></div>
+  </section>
+
+  <section class="blocco" id="domande">
+    <div class="testa"><h2>Domande frequenti</h2></div>
+    <div class="st-faq">
+      <details><summary>Il Sistema è gratis?</summary><p>Sì, si gioca gratis su itch.io.</p></details>
+      <details><summary>Su cosa si gioca?</summary><p>Direttamente nel browser, oppure scaricandolo per Windows e Linux dalla pagina itch.io.</p></details>
+      <details><summary>Di cosa parla?</summary><p>È una satira della politica italiana: parti dal Municipio e provi a scalare fino al Quirinale, tra comizi, talk show, giornali e colpi bassi.</p></details>
+      <details><summary>Chi l'ha fatto?</summary><p>L'ho fatto io, Davide Durazzi, con Godot. Lo porto anche in diretta su Twitch.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <strong>Davide Durazzi</strong>
+  <nav id="social" aria-label="Social"></nav>
+  <span class="small"><a href="/azienda">L'azienda</a> · <a href="/ufficio">L'ufficio</a> · <a href="/consigli">Consigli</a> · <a href="/media-kit">Collabora</a> · <a href="/siti">Siti per attività</a> · <a href="/il-sistema">Il Sistema</a> · <a href="/ricordati">Ricordati</a> · <a href="/#offerte">Offerte</a> · <a href="/privacy">Privacy</a></span>
+</div></footer>
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+<img src="https://tracker.metricool.com/c3po.jpg?hash=860cf6b36e08b6feb1df51d897103456" alt="" width="1" height="1" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
+<script defer src="/design/kit.js"></script>
+</body>
+</html>
