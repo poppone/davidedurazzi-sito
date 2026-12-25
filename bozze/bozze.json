@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "audi-avvia-test-di-guida-autonoma-di-livello-4-in-germania-20261225",
     "titolo": "Audi avvia test di guida autonoma di Livello 4 in Germania",
@@ -46,7 +46,7 @@
   },
   {
     "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "gemini-di-google-ricerca-e-riassunto-delle-chat-di-messaggi-20261225",
     "titolo": "Gemini di Google: ricerca e riassunto delle chat di Messaggi",
     "sezione": "tecnologia",
@@ -75,7 +75,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "gta-6-su-ps5-sony-indaga-sull-errore-ce-108255-1-e-offre-rimborsi-20261225",
     "titolo": "GTA 6 su PS5: Sony indaga sull'errore CE-108255-1 e offre rimborsi",
