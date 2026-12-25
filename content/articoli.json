@@ -1,5 +1,69 @@
 [
   {
+    "slug": "gta-6-su-ps5-sony-indaga-sull-errore-ce-108255-1-e-offre-rimborsi-20261225",
+    "titolo": "GTA 6 su PS5: Sony indaga sull'errore CE-108255-1 e offre rimborsi",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-25",
+    "sommario": "Sony sta indagando sull'errore CE-108255-1 che provoca arresti improvvisi di GTA 6 su PS5 e ha annunciato rimborsi per i giocatori interessati.",
+    "testo": [
+      "Secondo Everyeye, Sony ha avviato un'indagine sull'errore CE-108255-1, segnalato da numerosi utenti di GTA 6 su PS5, e ha predisposto rimborsi per chi ha subito il problema.",
+      "Gli arresti improvvisi, descritti nella stessa fonte, si moltiplicano sulla console, compromettendo le partite e spingendo i giocatori a contattare l'assistenza Sony.",
+      "Nonostante le dimensioni e le complessità tecniche di GTA 6, il titolo è stato rilasciato nei negozi in una versione complessivamente solida, secondo la stessa testata."
+    ],
+    "fonti": [
+      {
+        "nome": "Everyeye: GTA 6 su PS5: Sony indaga sull'errore CE-108255-1 e offre rimborsi ai giocatori",
+        "url": "https://www.everyeye.it/notizie/gta-6-ps5-sony-indagaerrore-ce-108255-1-offre-rimborsi-giocatori-914319.html"
+      }
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "GTA 6"
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-25T05:56:46+01:00"
+  },
+  {
+    "slug": "audi-avvia-test-di-guida-autonoma-di-livello-4-in-germania-20261225",
+    "titolo": "Audi avvia test di guida autonoma di Livello 4 in Germania",
+    "sezione": "motori",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-25",
+    "sommario": "Audi ha ottenuto l’autorizzazione dal KBA per testare su strade e autostrade tedesche il suo sistema di guida autonoma di Livello 4, sviluppato con Cariad.",
+    "testo": [
+      "Secondo HDmotori, l’autorità tedesca KBA ha concesso ad Audi il via libera per effettuare prove di guida autonoma di Livello 4 sul territorio nazionale.",
+      "Le prove potranno svolgersi su strade e autostrade con limiti di velocità fino a 130 km/h, come indicato nella comunicazione dell’autorità.",
+      "Il sistema testato è stato sviluppato in collaborazione con Cariad, la divisione di software di Audi."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: Audi: via libera in Germania ai test sulla guida autonoma di Livello 4",
+        "url": "https://www.hdmotori.it/audi-germania-guida-autonoma-livello-4/"
+      }
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che i test di guida autonoma di livello 4 di Audi in Germania possano migliorare la sicurezza stradale?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "I test di livello 4, autorizzati dal KBA, consentono di valutare il sistema su strade e autostrade reali fino a 130 km/h, fornendo dati concreti su come l’automazione gestisce situazioni complesse e migliorando la sicurezza prima di una diffusione su larga scala.",
+        "Il coinvolgimento di Cariad nello sviluppo garantisce che il software sia stato progettato con standard di sicurezza avanzati e testato in ambienti controllati, riducendo il margine di errore umano tipico della guida tradizionale.",
+        "Le prove su strada, sotto la supervisione delle autorità tedesche, permettono di identificare e correggere eventuali criticità in un contesto reale, contribuendo a creare una tecnologia più affidabile e pronta a ridurre incidenti una volta introdotta sul mercato."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "I test di livello 4 sono ancora sperimentali: le prove su strade e autostrade tedesche non coprono la varietà completa di situazioni reali che gli automobilisti incontrano quotidianamente, perciò il rischio di incidenti non è eliminato.",
+        "Le tecnologie autonome, pur avanzate, possono incontrare difficoltà di fronte a eventi imprevisti come ostacoli improvvisi, condizioni meteorologiche avverse o comportamenti erratici di altri conducenti, limitando l’efficacia nella reale sicurezza stradale.",
+        "Le prove autorizzate dal KBA sono limitate a percorsi specifici e a una velocità massima di 130 km/h; tali condizioni controllate non riflettono l’intero contesto del traffico nazionale, quindi i risultati non garantiscono un miglioramento generale della sicurezza su tutta la rete stradale."
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-25T05:56:46+01:00"
+  },
+  {
     "slug": "spacex-completa-il-primo-doppio-recupero-della-starship-20261224",
     "titolo": "SpaceX completa il primo doppio recupero della Starship",
     "sezione": "tecnologia",
