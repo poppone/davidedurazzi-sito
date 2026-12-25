@@ -1,1 +1,108 @@
-[]
+[
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "audi-avvia-test-di-guida-autonoma-di-livello-4-in-germania-20261225",
+    "titolo": "Audi avvia test di guida autonoma di Livello 4 in Germania",
+    "sezione": "motori",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-25",
+    "sommario": "Audi ha ottenuto l’autorizzazione dal KBA per testare su strade e autostrade tedesche il suo sistema di guida autonoma di Livello 4, sviluppato con Cariad.",
+    "testo": [
+      "Secondo HDmotori, l’autorità tedesca KBA ha concesso ad Audi il via libera per effettuare prove di guida autonoma di Livello 4 sul territorio nazionale.",
+      "Le prove potranno svolgersi su strade e autostrade con limiti di velocità fino a 130 km/h, come indicato nella comunicazione dell’autorità.",
+      "Il sistema testato è stato sviluppato in collaborazione con Cariad, la divisione di software di Audi."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: Audi: via libera in Germania ai test sulla guida autonoma di Livello 4",
+        "url": "https://www.hdmotori.it/audi-germania-guida-autonoma-livello-4/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sui test di guida autonoma di Livello 4?",
+      "Ritenete che la velocità massima di 130 km/h sia adeguata per le prove?",
+      "Quali aspetti della collaborazione tra Audi e Cariad vi incuriosiscono di più?"
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che i test di guida autonoma di livello 4 di Audi in Germania possano migliorare la sicurezza stradale?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "I test di livello 4, autorizzati dal KBA, consentono di valutare il sistema su strade e autostrade reali fino a 130 km/h, fornendo dati concreti su come l’automazione gestisce situazioni complesse e migliorando la sicurezza prima di una diffusione su larga scala.",
+        "Il coinvolgimento di Cariad nello sviluppo garantisce che il software sia stato progettato con standard di sicurezza avanzati e testato in ambienti controllati, riducendo il margine di errore umano tipico della guida tradizionale.",
+        "Le prove su strada, sotto la supervisione delle autorità tedesche, permettono di identificare e correggere eventuali criticità in un contesto reale, contribuendo a creare una tecnologia più affidabile e pronta a ridurre incidenti una volta introdotta sul mercato."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "I test di livello 4 sono ancora sperimentali: le prove su strade e autostrade tedesche non coprono la varietà completa di situazioni reali che gli automobilisti incontrano quotidianamente, perciò il rischio di incidenti non è eliminato.",
+        "Le tecnologie autonome, pur avanzate, possono incontrare difficoltà di fronte a eventi imprevisti come ostacoli improvvisi, condizioni meteorologiche avverse o comportamenti erratici di altri conducenti, limitando l’efficacia nella reale sicurezza stradale.",
+        "Le prove autorizzate dal KBA sono limitate a percorsi specifici e a una velocità massima di 130 km/h; tali condizioni controllate non riflettono l’intero contesto del traffico nazionale, quindi i risultati non garantiscono un miglioramento generale della sicurezza su tutta la rete stradale."
+      ]
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "gemini-di-google-ricerca-e-riassunto-delle-chat-di-messaggi-20261225",
+    "titolo": "Gemini di Google: ricerca e riassunto delle chat di Messaggi",
+    "sezione": "tecnologia",
+    "rubrica": "",
+    "data": "2026-12-25",
+    "sommario": "Gemini può ora cercare e riassumere le conversazioni di Google Messaggi; la funzione è in beta negli USA.",
+    "testo": [
+      "Secondo HDblog, Google ha ampliato le capacità di Gemini includendo la possibilità di cercare all'interno delle chat di Google Messaggi e di generarne un riassunto.",
+      "La stessa fonte segnala l'avvio di una fase beta negli Stati Uniti, dove gli utenti possono provare l'accesso alle proprie conversazioni tramite Gemini.",
+      "HDblog indica che la beta consente a Gemini di analizzare i messaggi per fornire risposte contestuali, senza ulteriori dettagli sul funzionamento."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: Gemini ora può cercare e riassumere le chat di Google Messaggi",
+        "url": "https://www.hdblog.it/google/articoli/n681162/gemini-google-messaggi-ricerca-riassunto-chat-beta/"
+      }
+    ],
+    "nota_critico": [
+      "L'articolo afferma che la beta consente a Gemini di \"analizzare i messaggi per fornire risposte contestuali\", ma nella fonte HDblog non è menzionato questo aspetto; la fonte parla solo di ricerca e riassunto delle chat."
+    ],
+    "domande_live": [
+      "Qual è la vostra opinione sull'idea di far riassumere le chat a un'IA?",
+      "In che contesti pensate possa risultare utile questa funzione?",
+      "Quali timori avete riguardo alla privacy dei vostri messaggi?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "gta-6-su-ps5-sony-indaga-sull-errore-ce-108255-1-e-offre-rimborsi-20261225",
+    "titolo": "GTA 6 su PS5: Sony indaga sull'errore CE-108255-1 e offre rimborsi",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-25",
+    "sommario": "Sony sta indagando sull'errore CE-108255-1 che provoca arresti improvvisi di GTA 6 su PS5 e ha annunciato rimborsi per i giocatori interessati.",
+    "testo": [
+      "Secondo Everyeye, Sony ha avviato un'indagine sull'errore CE-108255-1, segnalato da numerosi utenti di GTA 6 su PS5, e ha predisposto rimborsi per chi ha subito il problema.",
+      "Gli arresti improvvisi, descritti nella stessa fonte, si moltiplicano sulla console, compromettendo le partite e spingendo i giocatori a contattare l'assistenza Sony.",
+      "Nonostante le dimensioni e le complessità tecniche di GTA 6, il titolo è stato rilasciato nei negozi in una versione complessivamente solida, secondo la stessa testata."
+    ],
+    "fonti": [
+      {
+        "nome": "Everyeye: GTA 6 su PS5: Sony indaga sull'errore CE-108255-1 e offre rimborsi ai giocatori",
+        "url": "https://www.everyeye.it/notizie/gta-6-ps5-sony-indagaerrore-ce-108255-1-offre-rimborsi-giocatori-914319.html"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Hai riscontrato i crash di GTA 6 su PS5?",
+      "Hai già richiesto il rimborso a Sony?",
+      "Qual è la tua esperienza di gioco con GTA 6 su PS5?"
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "GTA 6"
+    }
+  }
+]
