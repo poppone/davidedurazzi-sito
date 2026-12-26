@@ -1,5 +1,88 @@
 [
   {
+    "slug": "square-enix-affida-i-test-dei-giochi-all-ia-il-ruolo-umano-rimane-cruc-20261226",
+    "titolo": "Square Enix affida i test dei giochi all'IA: il ruolo umano rimane cruciale",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2026-12-26",
+    "sommario": "Square Enix utilizza l'intelligenza artificiale per il controllo qualità dei videogiochi, ma il contributo umano resta indispensabile, secondo IGN Italia.",
+    "testo": [
+      "Secondo IGN Italia, Square Enix ha introdotto nuovi sistemi di controllo qualità basati sull'intelligenza artificiale per testare i propri videogiochi.",
+      "Il lead programmer ha dichiarato che questi sistemi sono \"ottimi\" e che \"la maggior parte dei vecchi sistemi è superflua\".",
+      "Nonostante le potenzialità dell'IA, il medesimo programmatore ha sottolineato che il contributo umano resta indispensabile per il processo di testing."
+    ],
+    "fonti": [
+      {
+        "nome": "IGN Italia: Square Enix affida i test dei giochi all'IA: \"La maggior parte dei vecchi sistemi è superflua\"",
+        "url": "https://it.ign.com/dragon-quest-vii-reimagined/229993/square-enix-affida-i-test-dei-giochi-allia-la-maggior-parte-dei-vecchi-sistemi-e-superflua"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-26T05:55:23+01:00"
+  },
+  {
+    "slug": "chatgpt-e-codex-aggiungono-la-generazione-audio-da-testo-20261226",
+    "titolo": "ChatGPT e Codex aggiungono la generazione audio da testo",
+    "sezione": "ai",
+    "rubrica": "",
+    "data": "2026-12-26",
+    "sommario": "OpenAI ha inserito la possibilità di creare musica, effetti sonori e voci a partire da testo, disponibile nei piani a pagamento.",
+    "testo": [
+      "Secondo HDblog, OpenAI ha ampliato le capacità di ChatGPT e Codex includendo la generazione di contenuti audio a partire da testo.",
+      "La nuova funzionalità consente di produrre musica, effetti sonori e voci sintetiche direttamente dalle richieste scritte dell'utente.",
+      "Questa opzione è stata introdotta nei piani a pagamento dei servizi, ampliando l'offerta per gli abbonati."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: ChatGPT e Codex ora generano musica, effetti sonori e voci",
+        "url": "https://www.hdblog.it/tecnologia/articoli/n681243/chatgpt-codex-sound-generazione-audio-musica/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-26T05:55:23+01:00"
+  },
+  {
+    "slug": "tesla-cybercab-consegna-del-primo-esemplare-privato-ad-austin-20261226",
+    "titolo": "Tesla Cybercab: consegna del primo esemplare privato ad Austin",
+    "sezione": "motori",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-26",
+    "sommario": "Secondo HDmotori, la prima Cybercab biposto è stata consegnata a un cliente privato ad Austin, senza volante e con ricarica esclusiva ai Supercharger.",
+    "testo": [
+      "Secondo HDmotori, la prima Tesla Cybercab, un veicolo autonomo a due posti, è stata consegnata a un privato nella città di Austin.",
+      "Il modello non dispone di volante e può ricaricarsi esclusivamente presso le stazioni Supercharger di Tesla.",
+      "Il proprietario dovrà pagare un canone mensile obbligatorio di 299 dollari per l’utilizzo del servizio."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: Tesla Cybercab: consegnato il primo esemplare venduto ad un privato",
+        "url": "https://www.hdmotori.it/tesla-cybercab-consegna-privato/"
+      }
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che il canone mensile obbligatorio di 299 $ per la Tesla Cybercab possa limitare l'accesso di molte persone a questo veicolo?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Secondo le informazioni disponibili, il canone obbligatorio di 299 $ al mese si aggiunge al costo di acquisto, rendendo l’abbonamento più oneroso rispetto a un’auto tradizionale senza costi fissi mensili.",
+        "Secondo le stesse fonti, la dipendenza esclusiva dai Supercharger, una rete a pagamento, può aumentare le spese mensili, soprattutto in aree con scarsa copertura.",
+        "Alcune descrizioni indicano che il modello è biposto e privo di volante, limitando l’uso a una sola persona o a brevi tragitti; combinato al canone, il valore percepito può risultare inferiore per molti consumatori."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Secondo HDmotori, il canone mensile di 299 $ comprende ricarica ai Supercharger, manutenzione e assicurazione, rendendo il costo totale più prevedibile e competitivo rispetto all’acquisto tradizionale con spese separate.",
+        "Il modello di abbonamento è già diffuso nel mercato automobilistico; diverse case propongono soluzioni simili a prezzi comparabili, perciò il canone non rappresenta un ostacolo insormontabile.",
+        "Secondo le informazioni fornite, la Cybercab è autonoma e priva di volante, eliminando la necessità di una licenza di guida e riducendo i costi legati al conducente, rendendo il canone potenzialmente più conveniente rispetto a un’auto convenzionale con autista."
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-26T05:55:23+01:00"
+  },
+  {
     "slug": "gta-6-su-ps5-sony-indaga-sull-errore-ce-108255-1-e-offre-rimborsi-20261225",
     "titolo": "GTA 6 su PS5: Sony indaga sull'errore CE-108255-1 e offre rimborsi",
     "sezione": "gaming",
