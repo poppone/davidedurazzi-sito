@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "tesla-cybercab-consegna-del-primo-esemplare-privato-ad-austin-20261226",
     "titolo": "Tesla Cybercab: consegna del primo esemplare privato ad Austin",
@@ -45,7 +45,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "chatgpt-e-codex-aggiungono-la-generazione-audio-da-testo-20261226",
     "titolo": "ChatGPT e Codex aggiungono la generazione audio da testo",
@@ -73,7 +73,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "square-enix-affida-i-test-dei-giochi-all-ia-il-ruolo-umano-rimane-cruc-20261226",
     "titolo": "Square Enix affida i test dei giochi all'IA: il ruolo umano rimane cruciale",
