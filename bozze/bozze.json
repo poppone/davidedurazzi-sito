@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "daihatsu-e-smart-hybrid-la-prima-kei-car-ibrida-20261227",
     "titolo": "Daihatsu e-Smart Hybrid: la prima kei car ibrida",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "arriva-il-remake-di-the-simpsons-hit-run-20261227",
     "titolo": "Arriva il remake di The Simpsons: Hit & Run",
@@ -59,7 +59,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "film-di-the-legend-of-zelda-svelati-cast-e-data-20261227",
     "titolo": "Film di The Legend of Zelda: svelati cast e data",
