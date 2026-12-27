@@ -15,6 +15,10 @@ _esauriti: set[str] = set()
 _caduti: set[str] = set()  # fornitori falliti del tutto: per il resto del giro si saltano
 
 
+class RichiestaGrande(RuntimeError):
+    """Il fornitore risponde, ma questa richiesta supera i suoi limiti: si salta solo questa chiamata."""
+
+
 def _modelli() -> list[str]:
     riserva = getattr(config, "MODELLI_RISERVA", ["gemini-flash-lite-latest", "gemini-3.5-flash-lite"])
     lista = [config.GEMINI_MODEL] + [m for m in riserva if m != config.GEMINI_MODEL]
@@ -51,7 +55,9 @@ def _groq_modelli() -> list[str]:
 def _groq(sistema: str, richiesta: str, temperatura: float) -> dict:
     """Riserva gratuita: Groq (API compatibile OpenAI). Prova i modelli in ordine."""
     ultimo = ""
-    for modello in _groq_modelli()[:5]:
+    troppo_grande = 0
+    modelli = _groq_modelli()[:5]
+    for modello in modelli:
         for tentativo in range(2):
             try:
                 r = requests.post(
@@ -74,11 +80,16 @@ def _groq(sistema: str, richiesta: str, temperatura: float) -> dict:
                     continue
             ultimo = f"{modello}: HTTP {r.status_code} {r.text[:300]}"
             print(f"[llm] groq {ultimo}")
+            if r.status_code == 413 or (r.status_code == 400 and "reduce the length" in r.text):
+                troppo_grande += 1
+                break
             if r.status_code == 429:
                 time.sleep(min(30, 8 * (tentativo + 1)))
                 continue
             break
         time.sleep(3)
+    if modelli and troppo_grande == len(modelli):
+        raise RichiestaGrande(f"Groq: richiesta troppo grande per tutti i modelli. Ultimo errore: {ultimo}")
     raise RuntimeError(f"Groq non disponibile. Ultimo errore: {ultimo}")
 
 
@@ -135,6 +146,9 @@ def chiedi(sistema: str, richiesta: str, temperatura: float = 0.4) -> dict:
     for nome, funzione in _fornitori():
         try:
             return funzione(sistema, richiesta, temperatura)
+        except RichiestaGrande as e:
+            errori.append(str(e))
+            print(f"[llm] {e} -> salto {nome} solo per questa richiesta")
         except RuntimeError as e:
             _caduti.add(nome)
             errori.append(str(e))
@@ -166,7 +180,7 @@ def _gemini(sistema: str, richiesta: str, temperatura: float = 0.4) -> dict:
                     URL.format(model=modello),
                     headers={"x-goog-api-key": config.GEMINI_API_KEY, "Content-Type": "application/json"},
                     json=corpo,
-                    timeout=180,
+                    timeout=90,
                 )
                 _ultima = time.time()
             except (requests.exceptions.Timeout, requests.exceptions.RequestException) as e:
