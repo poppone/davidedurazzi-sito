@@ -61,5 +61,14 @@
       "benzina": 17,
       "diesel": 17
     }
+  },
+  {
+    "data": "2026-12-27",
+    "benzina": 1.863,
+    "diesel": 2.127,
+    "distributori": {
+      "benzina": 18,
+      "diesel": 18
+    }
   }
 ]
