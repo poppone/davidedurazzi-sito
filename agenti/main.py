@@ -47,8 +47,18 @@ def main() -> None:
     aree_oggi = [a for a in (forzate or config.PALINSESTO[OGGI.weekday()]) if a in config.AREE_AMMESSE]
     print(f"[palinsesto] oggi: {aree_oggi}")
     temi, usati = [], set()
-    gia_pubblicati = [a.get("titolo", "") for a in leggi(RADICE / "content" / "articoli.json")][-10:]
+    pubblicati = leggi(RADICE / "content" / "articoli.json")
+    gia_pubblicati = [a.get("titolo", "") for a in pubblicati][:10]  # articoli.json ha i più recenti in cima
     scelti = [t for t in gia_pubblicati if t]
+    # Le notizie già usate come fonte di un articolo pubblicato non si riscrivono:
+    # il 28/12/2026 lo Scout ha riproposto Daihatsu e-Smart Hybrid, uscito il 27/12
+    # (prima si passavano allo Scout i 10 titoli più vecchi invece dei più recenti).
+    url_usati = {f.get("url") for a in pubblicati[:40] for f in a.get("fonti", []) if isinstance(f, dict)}
+    prima = len(notizie)
+    notizie = [n for n in notizie if n.get("url") not in url_usati]
+    if prima != len(notizie):
+        print(f"[palinsesto] tolte {prima - len(notizie)} notizie già usate in articoli pubblicati")
+    per_id = {n["id"]: n for n in notizie}
 
     def prova(area: str) -> bool:
         if area == "libero":
