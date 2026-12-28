@@ -1,7 +1,6 @@
 [
   {
-    "approvato": false,
-    "scartare": false,
+    "scartare": true,
     "slug": "daihatsu-lancia-la-prima-kei-car-ibrida-esmart-hybrid-20261228",
     "titolo": "Daihatsu lancia la prima kei car ibrida e‑Smart Hybrid",
     "sezione": "motori",
@@ -25,10 +24,11 @@
       "Ritenete che l'autonomia di 1.000 km sia sufficiente per l'uso quotidiano?",
       "Quali criteri considerereste più importanti nella scelta di una kei car?"
     ],
-    "acquisto": null
+    "acquisto": null,
+    "nota_finch": "Doppione dell'articolo Daihatsu già pubblicato il 27/12"
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "ai-ricrea-vinile-con-la-videocamera-dello-smartphone-20261228",
     "titolo": "AI ricrea vinile con la videocamera dello smartphone",
@@ -56,7 +56,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "xbox-series-p-la-series-s-diventa-una-console-portatile-20261228",
     "titolo": "Xbox Series P: la Series S diventa una console portatile",
