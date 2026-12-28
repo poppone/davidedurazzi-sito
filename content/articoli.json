@@ -1,5 +1,66 @@
 [
   {
+    "slug": "xbox-series-p-la-series-s-diventa-una-console-portatile-20261228",
+    "titolo": "Xbox Series P: la Series S diventa una console portatile",
+    "sezione": "gaming",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-28",
+    "sommario": "Un modder indipendente ha trasformato la Xbox Series S in una versione portatile, ispirandosi ai progetti di handheld PC.",
+    "testo": [
+      "Secondo Everyeye, un programmatore e ingegnere indipendente ha modificato la sua Xbox Series S, creando una console portatile soprannominata Xbox Series P.",
+      "Il progetto si ispira al precedente tentativo di realizzare una PS4 portatile, dimostrando come la passione per il modding e i PC handheld possa spingere a soluzioni simili.",
+      "Questa iniziativa interessa soprattutto gli appassionati di modding e di gaming portatile, che vedono nella trasformazione una prova di ciò che è tecnicamente possibile."
+    ],
+    "fonti": [
+      {
+        "nome": "Everyeye: Xbox Series P è realtà: un modder trasforma Series S in una console portatile!",
+        "url": "https://www.everyeye.it/notizie/xbox-series-p-realta-modder-trasforma-series-s-console-portatile-918677.html"
+      }
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che trasformare la Xbox Series S in una console portatile sia una buona evoluzione per i videogiocatori?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Permette di portare la potenza della Series S ovunque, rendendo l’esperienza di gioco davvero mobile",
+        "Riutilizza una console già posseduta, evitando l’acquisto di un nuovo handheld e riducendo sprechi e costi",
+        "Stimola la community di modding a sperimentare soluzioni innovative, ampliando le possibilità di personalizzazione per i videogiocatori"
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Le modifiche hardware necessarie sono complesse e aumentano il rischio di surriscaldamento, accorciando la vita della console rispetto al design originale",
+        "Essendo un progetto di modding, non è supportato ufficialmente da Microsoft, quindi non si hanno aggiornamenti, garanzie o assistenza tecnica",
+        "Il peso e le dimensioni della Series S, pensata per una postazione fissa, rendono difficile ottenere una portabilità confortevole senza sacrificare qualità del display e autonomia della batteria"
+      ]
+    },
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-28T06:00:45+01:00"
+  },
+  {
+    "slug": "ai-ricrea-vinile-con-la-videocamera-dello-smartphone-20261228",
+    "titolo": "AI ricrea vinile con la videocamera dello smartphone",
+    "sezione": "tecnologia",
+    "rubrica": "",
+    "data": "2026-12-28",
+    "sommario": "Secondo HDblog, un'IA di OpenAI riproduce un disco in vinile usando solo la fotocamera di uno smartphone.",
+    "testo": [
+      "Un algoritmo di intelligenza artificiale è riuscito a ricreare la traccia audio di un vinile senza l'uso di un giradischi tradizionale, secondo HDblog.",
+      "Il sistema sfrutta la videocamera di uno smartphone per catturare le immagini del disco e, grazie al modello GPT‑6.3‑Astra di OpenAI, genera la riproduzione sonora, secondo HDblog.",
+      "HDblog sottolinea che la dimostrazione evidenzia una nuova modalità di interazione tra hardware comune e capacità avanzate di AI."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: L'AI riproduce un vinile senza giradischi: basta la videocamera dello smartphone",
+        "url": "https://www.hdblog.it/altadefinizione/articoli/n681347/openai-gpt-6-3-astra-dischi-vinile-videocamera/"
+      }
+    ],
+    "acquisto": null,
+    "pubblicato": true,
+    "pubblicato_il": "2026-12-28T06:00:45+01:00"
+  },
+  {
     "slug": "film-di-the-legend-of-zelda-svelati-cast-e-data-20261227",
     "titolo": "Film di The Legend of Zelda: svelati cast e data",
     "sezione": "gaming",
