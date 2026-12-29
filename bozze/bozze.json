@@ -1,1 +1,109 @@
-[]
+[
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "suzuki-ignis-elettrica-pronta-per-l-europa-220-km-di-autonomia-20261229",
+    "titolo": "Suzuki Ignis elettrica pronta per l'Europa: 220 km di autonomia",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-29",
+    "sommario": "Suzuki presenta la versione elettrica dell'Ignis, destinata al mercato europeo con una batteria da 26 kWh e 220 km di autonomia.",
+    "testo": [
+      "La casa giapponese ha annunciato che la nuova Ignis elettrica sarà presentata al Salone di Bruxelles 2027, segnando il suo ingresso nel mercato europeo.",
+      "Il modello monta una batteria da 26 kWh, garantisce circa 220 km di autonomia e utilizza la trazione anteriore a due ruote motrici, con quattro posti omologati.",
+      "Le dimensioni sono state pensate per l'uso urbano quotidiano, offrendo una citycar adatta alla mobilità cittadina.",
+      ""
+    ],
+    "fonti": [
+      {
+        "nome": "Motor1 Italia: La nuova Suzuki Ignis pronta a debuttare in Europa",
+        "url": "https://it.motor1.com/news/820151/suzuki-ignis-2027-debutto-bruxelles/"
+      },
+      {
+        "nome": "InsideEVs Italia: Ignis arriva in Europa con 220 km di autonomia. La citycar Suzuki si fa elettrica",
+        "url": "https://insideevs.it/news/820176/suzuki-ignis-elettrica-salone-bruxelles/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione su una citycar elettrica con 220 km di autonomia?",
+      "Ritenete importante la trazione anteriore per un'auto urbana?",
+      "Quanto influisce la capacità della batteria di 26 kWh nella scelta di un'auto elettrica?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "sony-ps5-dati-dei-giocatori-usati-per-addestrare-l-ia-20261229",
+    "titolo": "Sony PS5: dati dei giocatori usati per addestrare l'IA",
+    "sezione": "gaming",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-29",
+    "sommario": "Sony ha aggiornato l'informativa sulla privacy di PlayStation includendo una clausola che permette l'uso dei dati personali dei giocatori per lo sviluppo di intelligenza artificiale, secondo Spaziogames.",
+    "testo": [
+      "Sony ha aggiornato l'informativa sulla privacy di PlayStation inserendo una nuova disposizione che consente a Sony di utilizzare le informazioni personali dei giocatori per sviluppare e addestrare modelli di intelligenza artificiale, secondo Spaziogames.",
+      "La modifica interessa direttamente gli utenti, poiché i dati raccolti durante le sessioni di gioco potranno essere impiegati per alimentare sistemi di IA, sollevando questioni legate alla gestione della privacy personale.",
+      "L'aggiornamento è stato pubblicato nella versione più recente dell'informativa, ma la fonte non fornisce ulteriori dettagli operativi su come i dati verranno trattati."
+    ],
+    "fonti": [
+      {
+        "nome": "Spaziogames: PS5, Sony può usare i tuoi dati per addestrare l'IA",
+        "url": "https://www.spaziogames.it/notizie/ps5-sony-puo-usare-i-dati-personali-per-addestrare-lia"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sull'uso dei dati di gioco per addestrare l'IA?",
+      "Ritenete che la nuova informativa sulla privacy sia chiara e trasparente?",
+      "Quali misure vorreste vedere implementate per proteggere la vostra privacy?"
+    ],
+    "acquisto": null,
+    "domanda": "Sei d'accordo che Sony possa utilizzare i dati dei giocatori della PS5 per addestrare l'intelligenza artificiale?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Secondo la privacy policy di PlayStation, l'utilizzo dei dati dei giocatori per lo sviluppo e l'addestramento di modelli di intelligenza artificiale è previsto, quindi la pratica è contemplata nei termini accettati.",
+        "L'analisi dei dati di gioco può consentire di creare AI più accurate, migliorando la personalizzazione, il matchmaking e le funzionalità di assistenza, a beneficio della community.",
+        "L'uso dei dati dei giocatori permette a Sony di investire in ricerca e sviluppo più efficace, riducendo i costi di raccolta dati esterni e accelerando l'innovazione nei futuri titoli e servizi."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Secondo la privacy policy di PlayStation, l'uso dei dati personali per l'IA è previsto, ma molti utenti non hanno fornito un consenso esplicito, sollevando dubbi sul rispetto del principio di consenso informato.",
+        "L'utilizzo dei dati di gioco per l'IA comporta il rischio di raccogliere informazioni sensibili (abitudini di gioco, preferenze, dati di rete) che potrebbero essere vulnerabili a violazioni o usi non autorizzati, minando la sicurezza dei giocatori.",
+        "Concentrarsi sui dati di gioco per addestrare intelligenze artificiali può creare un conflitto di interessi: Sony potrebbe dare priorità allo sviluppo di prodotti proprietari rispetto alla trasparenza e alla protezione dei dati, indebolendo la fiducia dei consumatori."
+      ]
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "toyota-batterie-a-stato-solido-1000-km-e-ricarica-in-10-minuti-20261229",
+    "titolo": "Toyota: batterie a stato solido, 1000 km e ricarica in 10 minuti",
+    "sezione": "tecnologia",
+    "rubrica": "",
+    "data": "2026-12-29",
+    "sommario": "Secondo HDblog, Toyota punta alla produzione di batterie a stato solido dal 2027. Queste promettono un'autonomia di 1.000 km e ricariche rapide.",
+    "testo": [
+      "Secondo HDblog, le nuove batterie a stato solido sviluppate da Toyota promettono una rivoluzione nel settore. La caratteristica principale è la capacità di garantire un'autonomia di 1.000 km.",
+      "La testata riporta che queste batterie consentono anche ricariche molto rapide, specificando un tempo di 10 minuti per completare la carica.",
+      "Per quanto riguarda i tempi, HDblog indica che Toyota punta a iniziare la produzione di queste batterie a partire dal 2027.",
+      "Tuttavia, la fonte precisa che inizialmente queste tecnologie saranno destinate a pochi modelli, non a tutta la gamma del costruttore."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: Le nuove batterie Toyota promettono una rivoluzione: 1000 km in 10 min di ricarica",
+        "url": "https://www.hdmotori.it/batterie-toyota-1000-km-ricarica/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Avete già provato un'auto con batteria a stato solido?",
+      "Secondo voi, 10 minuti di ricarica bastano per sostituire le stazioni di servizio?",
+      "Preferireste un'auto con 1000 km di autonomia o una ricarica ancora più veloce?"
+    ],
+    "acquisto": null
+  }
+]
