@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "suzuki-ignis-elettrica-pronta-per-l-europa-220-km-di-autonomia-20261229",
     "titolo": "Suzuki Ignis elettrica pronta per l'Europa: 220 km di autonomia",
@@ -33,7 +33,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "sony-ps5-dati-dei-giocatori-usati-per-addestrare-l-ia-20261229",
     "titolo": "Sony PS5: dati dei giocatori usati per addestrare l'IA",
@@ -78,7 +78,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "toyota-batterie-a-stato-solido-1000-km-e-ricarica-in-10-minuti-20261229",
     "titolo": "Toyota: batterie a stato solido, 1000 km e ricarica in 10 minuti",
