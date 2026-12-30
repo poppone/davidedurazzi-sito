@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "ricarica-domestica-fino-al-25-di-energia-perso-prima-della-batteria-20261230",
     "titolo": "Ricarica domestica: fino al 25% di energia perso prima della batteria",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "nvidia-annuncia-nemotron-modello-ai-da-2-000-miliardi-di-parametri-20261230",
     "titolo": "NVIDIA annuncia Nemotron, modello AI da 2.000 miliardi di parametri",
@@ -56,7 +56,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "fan-crea-film-ia-finale-di-demon-slayer-sony-lo-rimuove-nasce-la-polem-20261230",
     "titolo": "Fan crea film IA finale di Demon Slayer, Sony lo rimuove: nasce la polemica",
