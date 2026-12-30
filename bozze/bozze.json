@@ -1,1 +1,103 @@
-[]
+[
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "ricarica-domestica-fino-al-25-di-energia-perso-prima-della-batteria-20261230",
+    "titolo": "Ricarica domestica: fino al 25% di energia perso prima della batteria",
+    "sezione": "motori",
+    "rubrica": "",
+    "data": "2026-12-30",
+    "sommario": "Secondo InsideEVs Italia, i test ADAC mostrano che fino a un quarto dell’energia erogata a casa non arriva alla batteria, a seconda di presa, wallbox e impianto.",
+    "testo": [
+      "I test condotti da ADAC, riportati da InsideEVs Italia, hanno rilevato che fino al 25% dell’energia fornita dalla rete domestica si disperde prima di raggiungere la batteria del veicolo elettrico.",
+      "Le perdite dipendono da diversi fattori: il tipo di presa utilizzata, la presenza o meno di una wallbox e le caratteristiche dell’impianto elettrico domestico, che influiscono sulla differenza tra il consumo misurato al contatore e l’energia effettivamente immagazzinata nella batteria.",
+      "Questi risultati evidenziano l’importanza di valutare l’infrastruttura di ricarica domestica per ottimizzare l’efficienza energetica dei veicoli elettrici."
+    ],
+    "fonti": [
+      {
+        "nome": "InsideEVs Italia: Ricarica domestica, fino a un quarto dell’energia si perde prima della batteria",
+        "url": "https://insideevs.it/news/820347/ricarica-domestica-auto-elettrica/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra esperienza con la ricarica domestica dei veicoli elettrici?",
+      "Avete notato differenze di efficienza tra l’uso di una presa tradizionale e una wallbox?",
+      "Quali soluzioni pensate possano ridurre le perdite di energia durante la ricarica a casa?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "nvidia-annuncia-nemotron-modello-ai-da-2-000-miliardi-di-parametri-20261230",
+    "titolo": "NVIDIA annuncia Nemotron, modello AI da 2.000 miliardi di parametri",
+    "sezione": "ai",
+    "rubrica": "",
+    "data": "2026-12-30",
+    "sommario": "NVIDIA sta sviluppando Nemotron, un modello di intelligenza artificiale da 2.000 miliardi di parametri, previsto per il 2027.",
+    "testo": [
+      "Secondo HDblog, NVIDIA ha confermato lo sviluppo di un nuovo modello di intelligenza artificiale chiamato Nemotron, con una scala di 2.000 miliardi di parametri.",
+      "Il ricercatore George Grigorev, citato nella stessa fonte, indica che il modello di punta dovrebbe arrivare nel 2027.",
+      "Grigorev aggiunge che Nemotron prevede circa 100 miliardi di parametri attivi per token, secondo le informazioni riportate da HDblog."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: NVIDIA prepara un modello AI Nemotron da 2.000 miliardi di parametri",
+        "url": "https://www.hdblog.it/nvidia/articoli/n681453/nvidia-nemotron-2000-miliardi-parametri-2027/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione su un modello AI da 2.000 miliardi di parametri?",
+      "Quali settori potrebbero beneficiare maggiormente di Nemotron?",
+      "Ritenete realistico il lancio previsto per il 2027?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "fan-crea-film-ia-finale-di-demon-slayer-sony-lo-rimuove-nasce-la-polem-20261230",
+    "titolo": "Fan crea film IA finale di Demon Slayer, Sony lo rimuove: nasce la polemica",
+    "sezione": "gaming",
+    "rubrica": "contraddittorio",
+    "data": "2026-12-30",
+    "sommario": "Un fan ha realizzato un film di 103 minuti con l’intero finale di Demon Slayer usando l’IA; Sony ha chiesto la rimozione, scatenando una discussione online.",
+    "testo": [
+      "Secondo IGN Italia, un appassionato ha prodotto un film di 103 minuti che ricostruisce l’intero arco finale di Demon Slayer, realizzato interamente con intelligenza artificiale e con un budget di circa 2.000 dollari.",
+      "Il progetto nasce dalla frustrazione per la lunga attesa della seconda stagione di Il Castello dell'Infinito, spingendo il fan a colmare il vuoto con una versione animata di alta qualità.",
+      "Sony ha intervenuto chiedendo la rimozione del video, sostenendo che viola i diritti della serie; la sua azione ha generato una vivace polemica tra gli utenti, che difendono la libertà creativa dei fan."
+    ],
+    "fonti": [
+      {
+        "nome": "IGN Italia: Demon Slayer: fan ricrea il finale in un film IA da 103 minuti, Sony lo rimuove e scatta la polemica",
+        "url": "https://it.ign.com/demon-slayer-il-castello-dellinfinito-parte-1/230033/demon-slayer-fan-ricrea-il-finale-in-un-film-ia-da-103-minuti-sony-lo-rimuove-e-scatta-la-polemica"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sull’uso dell’IA per ricreare contenuti di serie amate?",
+      "Ritenete giusta l’intervento di Sony nel rimuovere il film fan‑made?",
+      "Dove dovrebbe fermarsi la libertà dei fan nella produzione di opere basate su franchise esistenti?"
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che la rimozione da parte di Sony del film IA creato dai fan di Demon Slayer sia giusta?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "Il film realizzato dai fan utilizza personaggi, trama e scenari protetti da copyright di Demon Slayer; la diffusione di un'opera derivata senza autorizzazione viola i diritti di proprietà intellettuale di Sony.",
+        "Una versione non ufficiale, anche se di alta qualità, può creare confusione nel pubblico, facendo credere che sia contenuto approvato dalla casa produttrice, con potenziale impatto sulla reputazione del franchise.",
+        "Rimuovere il contenuto è coerente con la prassi di protezione del mercato: impedire la distribuzione di opere amatoriali non autorizzate aiuta a tutelare gli investimenti futuri di Sony nel settore."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "Il fan ha dedicato molto tempo e risorse per creare un film di 103 minuti, dimostrando un impegno e una passione notevoli; la rimozione penalizza tale sforzo creativo.",
+        "Il risultato è di alta qualità e offre ai fan un modo per vivere l'arco finale di Demon Slayer, quindi eliminarlo priva la community di un contenuto apprezzato.",
+        "L'intervento di Sony, senza un dialogo con i fan o proposte alternative, può essere percepito come una forma di censura, rischiando di allontanare il pubblico e indebolire il rapporto con la fanbase."
+      ]
+    }
+  }
+]
