@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "cruscotto-modulare-la-nuova-frontiera-dellabitacolo-stellantis-20261231",
     "titolo": "Cruscotto modulare: la nuova frontiera dell’abitacolo Stellantis",
@@ -28,7 +28,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "pokemon-dream-world-il-progetto-amatoriale-scatena-proteste-in-giappon-20261231",
     "titolo": "Pokémon Dream World: il progetto amatoriale scatena proteste in Giappone",
@@ -76,7 +76,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "samsung-lancia-sensoryfriendly-mode-lai-che-attenua-i-suoni-fastidiosi-20261231",
     "titolo": "Samsung lancia Sensory‑Friendly Mode: l’AI che attenua i suoni fastidiosi",
