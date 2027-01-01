@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "tesla-la-nhtsa-estende-l-indagine-sulle-maniglie-a-3-7-milioni-di-vett-20270101",
     "titolo": "Tesla: la NHTSA estende l'indagine sulle maniglie a 3,7 milioni di vetture",
@@ -32,7 +32,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "attacchi-informatici-in-italia-oltre-1-400-casi-in-tre-mesi-molti-tram-20270101",
     "titolo": "Attacchi informatici in Italia: oltre 1.400 casi in tre mesi, molti tramite AI",
@@ -64,7 +64,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "marbles-on-stream-e-l-uso-dell-ia-recensioni-all-11-dopo-le-proteste-20270101",
     "titolo": "Marbles on Stream e l'uso dell'IA: recensioni all'11% dopo le proteste",
