@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "cina-vieta-i-comandi-solo-touch-obbligatori-pulsanti-fisici-20270102",
+    "titolo": "Cina vieta i comandi solo touch: obbligatori pulsanti fisici",
+    "sezione": "motori",
+    "rubrica": "contraddittorio",
+    "data": "2027-01-02",
+    "sommario": "Dal 1° luglio 2027 la normativa cinese richiederà pulsanti fisici per nove funzioni auto e limiterà le maniglie esterne a scomparsa, secondo HDmotori.",
+    "testo": [
+      "Secondo HDmotori, la Cina ha deciso di invertire la tendenza verso abitacoli minimalisti imponendo l'uso di pulsanti fisici per nove funzioni essenziali dei veicoli.",
+      "La nuova norma entrerà in vigore il 1° luglio 2027, obbligando i produttori a integrare comandi tangibili per quelle funzioni, eliminando i sistemi basati esclusivamente sul touch screen.",
+      "Contestualmente, a partire da oggi, sono state introdotte restrizioni sulle maniglie esterne completamente nascoste, per garantire una maggiore accessibilità fisica.",
+      "Questa decisione segna un cambiamento di rotta rispetto alle politiche precedenti, che favorivano interni sempre più privi di elementi meccanici."
+    ],
+    "fonti": [
+      {
+        "nome": "HDmotori: La Cina riscopre i pulsanti fisici: stop ai comandi solo touch e alle maniglie a scomparsa",
+        "url": "https://www.hdmotori.it/la-cina-riscopre-i-pulsanti-fisici-stop-ai-comandi-solo-touch-e-alle-maniglie-a-scomparsa/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sui pulsanti fisici rispetto ai comandi touch?",
+      "Ritenete utili le restrizioni sulle maniglie a scomparsa per la sicurezza?",
+      "Come pensate che questa normativa influenzerà il design delle auto in futuro?"
+    ],
+    "acquisto": null,
+    "domanda": "Ritieni che l'obbligo di pulsanti fisici nelle auto cinesi aumenterà la sicurezza dei conducenti?",
+    "tesi": {
+      "titolo": "Sì",
+      "punti": [
+        "I pulsanti fisici forniscono un feedback tattile immediato, permettendo al conducente di attivare le funzioni essenziali senza distogliere lo sguardo dalla strada, riducendo il rischio di distrazione visiva.",
+        "Le componenti meccaniche sono meno soggette a malfunzionamenti software, garantendo che funzioni critiche come luci di emergenza o tergicristalli rimangano operative in ogni momento.",
+        "Le normative cinesi prevedono l’uso di pulsanti fisici per facilitare l’operatività con guanti o in condizioni di pioggia, migliorando l’accessibilità e la sicurezza complessiva."
+      ]
+    },
+    "antitesi": {
+      "titolo": "No",
+      "punti": [
+        "L’obbligo di pulsanti fisici può costringere il conducente a spostare lo sguardo verso il cruscotto per trovare il comando giusto, aumentando il rischio di distrazione rispetto a un’interfaccia touch più intuitiva.",
+        "L’aggiunta di componenti meccaniche introduce nuovi punti di guasto; un pulsante difettoso o bloccato può impedire l’uso di funzioni critiche proprio quando servono.",
+        "Le norme uniformi non tengono conto delle diverse abitudini di guida e delle soluzioni digitali già adottate, risultando più un’imposizione normativa che un reale miglioramento della sicurezza."
+      ]
+    }
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "claude-privacy-a-rischio-per-la-condivisione-dei-titoli-delle-chat-20270102",
+    "titolo": "Claude: privacy a rischio per la condivisione dei titoli delle chat",
+    "sezione": "ai",
+    "rubrica": "",
+    "data": "2027-01-02",
+    "sommario": "Anthropic ha confermato che i titoli delle chat di Claude sono stati condivisi per due anni e mezzo, includendo anche dati di localizzazione in alcuni casi.",
+    "testo": [
+      "Secondo HDblog, Anthropic ha ammesso che i titoli delle conversazioni generate da Claude sono stati condivisi involontariamente per un periodo di due anni e mezzo.",
+      "La condivisione ha riguardato anche, in alcuni casi, informazioni di localizzazione degli utenti, sollevando preoccupazioni sulla tutela della privacy.",
+      "La notizia evidenzia un potenziale rischio per la riservatezza dei dati personali quando si interagisce con l’assistente AI Claude."
+    ],
+    "fonti": [
+      {
+        "nome": "HDblog: Claude, privacy a rischio: titoli delle chat condivisi per 2 anni e mezzo",
+        "url": "https://www.hdblog.it/sicurezza/articoli/n681799/claude-anthropic-titoli-chat-sift-privacy/"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Quanto ritenete importante la protezione dei titoli delle chat?",
+      "Avete notato problemi di privacy con altri assistenti AI?",
+      "Quali misure vi aspettate da Anthropic per migliorare la sicurezza dei dati?"
+    ],
+    "acquisto": null
+  },
+  {
+    "approvato": false,
+    "scartare": false,
+    "slug": "gta-vi-domina-il-natale-stimate-65-4-milioni-di-copie-vendute-20270102",
+    "titolo": "GTA VI domina il Natale: stimate 65,4 milioni di copie vendute",
+    "sezione": "gaming",
+    "rubrica": "",
+    "data": "2027-01-02",
+    "sommario": "Secondo IGN Italia, gli analisti prevedono oltre 65 milioni di copie vendute per GTA VI durante le festività natalizie, in attesa della conferma ufficiale.",
+    "testo": [
+      "Gli analisti hanno stimato che GTA VI abbia superato le 65,4 milioni di copie vendute nel periodo natalizio, secondo quanto riportato da IGN Italia.",
+      "La conferma definitiva di questi numeri dovrà arrivare nelle prossime settimane, in attesa del prossimo rendiconto finanziario di Take‑Two Interactive.",
+      "Il prossimo bilancio di Take‑Two fornirà i dati ufficiali, consentendo di verificare le stime attuali e capire l’effettivo impatto commerciale del titolo."
+    ],
+    "fonti": [
+      {
+        "nome": "IGN Italia: GTA VI domina il periodo natalizio: si stimano oltre 65 milioni di copie vendute",
+        "url": "https://it.ign.com/grand-theft-auto-vi/230080/gta-vi-domina-il-periodo-natalizio-si-stimano-oltre-65-milioni-di-copie-vendute"
+      }
+    ],
+    "nota_critico": [],
+    "domande_live": [
+      "Qual è la vostra opinione sulle stime di vendita di GTA VI?",
+      "Pensate che le vendite di GTA VI possano superare le previsioni degli analisti?",
+      "Quali aspetti di GTA VI vi hanno spinto a considerarlo un acquisto natalizio?"
+    ],
+    "acquisto": {
+      "tipo": "gioco",
+      "nome": "GTA VI"
+    }
+  }
+]
