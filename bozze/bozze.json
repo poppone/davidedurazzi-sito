@@ -1,6 +1,6 @@
 [
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "cina-vieta-i-comandi-solo-touch-obbligatori-pulsanti-fisici-20270102",
     "titolo": "Cina vieta i comandi solo touch: obbligatori pulsanti fisici",
@@ -46,7 +46,7 @@
     }
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "claude-privacy-a-rischio-per-la-condivisione-dei-titoli-delle-chat-20270102",
     "titolo": "Claude: privacy a rischio per la condivisione dei titoli delle chat",
@@ -74,7 +74,7 @@
     "acquisto": null
   },
   {
-    "approvato": false,
+    "approvato": true,
     "scartare": false,
     "slug": "gta-vi-domina-il-natale-stimate-65-4-milioni-di-copie-vendute-20270102",
     "titolo": "GTA VI domina il Natale: stimate 65,4 milioni di copie vendute",
